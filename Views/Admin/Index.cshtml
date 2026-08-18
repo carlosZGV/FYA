@@ -1,0 +1,127 @@
+@model IE_FYA_Blackboard.Dtos.DashboardAdminDto
+
+@{
+    ViewData["Title"] = "Dashboard Administrador";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h3 class="fw-bold text-dark mb-1"><i class="bi bi-speedometer2 me-2 text-primary"></i>Panel de Control Administrador</h3>
+    </div>
+    <div class="d-flex gap-2">
+        <a asp-action="Horarios" class="btn btn-primary rounded-3 shadow-sm fw-bold">
+            <i class="bi bi-calendar-event me-2"></i>Gestión de Horarios
+        </a>
+        <a asp-action="Matricula" class="btn btn-success rounded-3 shadow-sm fw-bold">
+            <i class="bi bi-person-plus-fill me-2"></i>Matrícula de Alumnos
+        </a>
+        <a asp-action="Docentes" class="btn btn-dark rounded-3 shadow-sm fw-bold">
+            <i class="bi bi-person-badge-fill me-2"></i>Gestión Docentes
+        </a>
+    </div>
+</div>
+
+<div class="row g-4 mb-4">
+    <div class="col-md-3">
+        <div class="card border-0 shadow-sm rounded-4 bg-primary text-white p-3">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <span class="text-white-50 small d-block mb-1">Total Alumnos</span>
+                    <h2 class="fw-bold mb-0">@Model.TotalAlumnos</h2>
+                </div>
+                <div class="fs-1 text-white-50"><i class="bi bi-people-fill"></i></div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card border-0 shadow-sm rounded-4 bg-success text-white p-3">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <span class="text-white-50 small d-block mb-1">Total Docentes</span>
+                    <h2 class="fw-bold mb-0">@Model.TotalDocentes</h2>
+                </div>
+                <div class="fs-1 text-white-50"><i class="bi bi-person-badge-fill"></i></div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card border-0 shadow-sm rounded-4 bg-warning text-dark p-3">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <span class="text-dark-50 small d-block mb-1">Secciones Activas</span>
+                    <h2 class="fw-bold mb-0">@Model.TotalSecciones</h2>
+                </div>
+                <div class="fs-1 text-dark-50"><i class="bi bi-diagram-3-fill"></i></div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card border-0 shadow-sm rounded-4 bg-dark text-white p-3">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <span class="text-white-50 small d-block mb-1">Horarios Registrados</span>
+                    <h2 class="fw-bold mb-0">@Model.TotalHorarios</h2>
+                </div>
+                <div class="fs-1 text-white-50"><i class="bi bi-clock-history"></i></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4">
+    <div class="col-md-6">
+        <div class="card shadow-sm border-0 rounded-4">
+            <div class="card-header bg-white border-0 pt-4 px-4">
+                <h5 class="fw-bold mb-0"><i class="bi bi-sliders me-2 text-primary"></i>Funcionalidades de Administración</h5>
+            </div>
+            <div class="card-body p-4">
+                <div class="list-group list-group-flush">
+                    <a asp-action="Horarios" class="list-group-item list-group-item-action py-3 d-flex align-items-center justify-content-between border-0 rounded-3 mb-2 bg-light">
+                        <div class="d-flex align-items-center">
+                            <span class="p-2 bg-primary bg-opacity-10 text-primary rounded-3 me-3"><i class="bi bi-calendar3 fs-4"></i></span>
+                            <div>
+                                <h6 class="fw-bold mb-0">Gestión y Movimiento de Horarios</h6>
+                                <small class="text-muted">Filtra por sección, asigna clases, docentes y aulas (con detección de cruces)</small>
+                            </div>
+                        </div>
+                        <i class="bi bi-chevron-right text-muted"></i>
+                    </a>
+                    <a asp-action="Matricula" class="list-group-item list-group-item-action py-3 d-flex align-items-center justify-content-between border-0 rounded-3 mb-2 bg-light">
+                        <div class="d-flex align-items-center">
+                            <span class="p-2 bg-success bg-opacity-10 text-success rounded-3 me-3"><i class="bi bi-journal-plus fs-4"></i></span>
+                            <div>
+                                <h6 class="fw-bold mb-0">Control de Matrícula de Alumnos</h6>
+                                <small class="text-muted">Registra estudiantes y asigna a su grado y sección correspondiente</small>
+                            </div>
+                        </div>
+                        <i class="bi bi-chevron-right text-muted"></i>
+                    </a>
+                    <a asp-action="Docentes" class="list-group-item list-group-item-action py-3 d-flex align-items-center justify-content-between border-0 rounded-3 bg-light">
+                        <div class="d-flex align-items-center">
+                            <span class="p-2 bg-dark bg-opacity-10 text-dark rounded-3 me-3"><i class="bi bi-person-badge fs-4"></i></span>
+                            <div>
+                                <h6 class="fw-bold mb-0">Gestión y Registro de Docentes</h6>
+                                <small class="text-muted">Registra nuevos profesores y gestiona su especialidad y accesos</small>
+                            </div>
+                        </div>
+                        <i class="bi bi-chevron-right text-muted"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card shadow-sm border-0 rounded-4">
+            <div class="card-header bg-white border-0 pt-4 px-4">
+                <h5 class="fw-bold mb-0"><i class="bi bi-info-circle-fill me-2 text-info"></i>Información Institucional</h5>
+            </div>
+            <div class="card-body p-4">
+                <p class="text-muted">
+                    Bienvenido al panel del Administrador de la <strong>Institución Educativa Pública "FYA"</strong>. Desde este módulo puedes gestionar la programación académica anual y controlar la distribución de la carga horaria del colegio.
+                </p>
+
+            </div>
+        </div>
+    </div>
+</div>

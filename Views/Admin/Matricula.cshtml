@@ -1,0 +1,199 @@
+@model IE_FYA_Blackboard.Dtos.AlumnoMatriculaDto
+
+@{
+    ViewData["Title"] = "Control de Matrícula de Alumnos";
+    var alumnos = ViewBag.Alumnos as IEnumerable<IE_FYA_Blackboard.Models.Alumno> ?? new List<IE_FYA_Blackboard.Models.Alumno>();
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h3 class="fw-bold text-dark mb-1"><i class="bi bi-person-plus-fill me-2 text-success"></i>Control de Matrícula de Alumnos</h3>
+        <p class="text-muted mb-0">Registro de nuevos estudiantes y asignación a su grado y sección correspondiente</p>
+    </div>
+</div>
+
+@if (TempData["MensajeExito"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show border-0 shadow-sm rounded-3 mb-4" role="alert">
+        <i class="bi bi-check-circle-fill me-2"></i>@TempData["MensajeExito"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+<div class="row g-4">
+    <div class="col-lg-5">
+        <div class="card shadow-sm border-0 rounded-4">
+            <div class="card-header bg-dark text-white p-4 rounded-top-4">
+                <h5 class="mb-0 fw-bold text-warning"><i class="bi bi-journal-plus me-2"></i>Formulario de Matrícula</h5>
+            </div>
+            <div class="card-body p-4">
+                <form asp-action="Matricula" method="post">
+                    @Html.AntiForgeryToken()
+                    <div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-6">
+                            <label asp-for="Nombres" class="form-label fw-semibold">Nombres</label>
+                            <input asp-for="Nombres" class="form-control rounded-3" placeholder="Ej: Juan Diego" required />
+                            <span asp-validation-for="Nombres" class="text-danger small"></span>
+                        </div>
+                        <div class="col-6">
+                            <label asp-for="Apellidos" class="form-label fw-semibold">Apellidos</label>
+                            <input asp-for="Apellidos" class="form-control rounded-3" placeholder="Ej: Pérez" required />
+                            <span asp-validation-for="Apellidos" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-6">
+                            <label asp-for="Username" class="form-label fw-semibold">Usuario Login</label>
+                            <input asp-for="Username" class="form-control rounded-3" placeholder="Ej: alumno4" required />
+                            <span asp-validation-for="Username" class="text-danger small"></span>
+                        </div>
+                        <div class="col-6">
+                            <label asp-for="Password" class="form-label fw-semibold">Contraseña</label>
+                            <input asp-for="Password" type="password" class="form-control rounded-3" placeholder="Ej: 123456" required />
+                            <span asp-validation-for="Password" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-6">
+                            <label asp-for="DNI" class="form-label fw-semibold">DNI</label>
+                            <input asp-for="DNI" class="form-control rounded-3" placeholder="Ej: 78965412" required />
+                            <span asp-validation-for="DNI" class="text-danger small"></span>
+                        </div>
+                        <div class="col-6">
+                            <label asp-for="Email" class="form-label fw-semibold">Correo (Opcional)</label>
+                            <input asp-for="Email" type="email" class="form-control rounded-3" placeholder="correo@ejemplo.com" />
+                            <span asp-validation-for="Email" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-6">
+                            <label asp-for="GradoID" class="form-label fw-semibold">Grado</label>
+                            <select asp-for="GradoID" class="form-select rounded-3" asp-items="ViewBag.Grados"></select>
+                            <span asp-validation-for="GradoID" class="text-danger small"></span>
+                        </div>
+                        <div class="col-6">
+                            <label asp-for="SeccionID" class="form-label fw-semibold">Sección</label>
+                            <select asp-for="SeccionID" class="form-select rounded-3" asp-items="ViewBag.Secciones"></select>
+                            <span asp-validation-for="SeccionID" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="NombreApoderado" class="form-label fw-semibold">Nombre del Apoderado</label>
+                        <input asp-for="NombreApoderado" class="form-control rounded-3" placeholder="Ej: Roberto Pérez" />
+                    </div>
+
+                    <div class="mb-4">
+                        <label asp-for="TelefonoApoderado" class="form-label fw-semibold">Teléfono Apoderado</label>
+                        <input asp-for="TelefonoApoderado" class="form-control rounded-3" placeholder="Ej: 998877665" />
+                    </div>
+
+                    <div class="d-grid">
+                        <button type="submit" class="btn btn-success btn-lg rounded-3 fw-bold shadow-sm">
+                            <i class="bi bi-save me-2"></i>Registrar Matrícula
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-7">
+        <div class="card shadow-sm border-0 rounded-4">
+            <div class="card-header bg-white border-0 pt-4 px-4 d-flex justify-content-between align-items-center">
+                <h5 class="fw-bold mb-0"><i class="bi bi-people-fill me-2 text-primary"></i>Alumnos Matriculados</h5>
+                <span class="badge bg-secondary bg-opacity-10 text-secondary border px-3 py-2 rounded-pill">Total: @alumnos.Count()</span>
+            </div>
+            <div class="card-body p-0">
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle mb-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th class="ps-4 py-3">Alumno</th>
+                                <th class="py-3">DNI</th>
+                                <th class="py-3">Grado / Sección</th>
+                                <th class="py-3">Apoderado</th>
+                                <th class="text-center py-3 pe-4">Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @if (!alumnos.Any())
+                            {
+                                <tr>
+                                    <td colspan="5" class="text-center py-4 text-muted">No hay alumnos registrados.</td>
+                                </tr>
+                            }
+                            else
+                            {
+                                @foreach (var item in alumnos)
+                                {
+                                    <tr>
+                                        <td class="ps-4 fw-bold text-dark">
+                                            @(item.Usuario != null ? item.Usuario.Nombres + " " + item.Usuario.Apellidos : "Sin Nombre")
+                                            <span class="d-block text-muted small">@@@item.Usuario?.Username</span>
+                                        </td>
+                                        <td><code>@item.DNI</code></td>
+                                        <td>
+                                            <span class="badge bg-primary bg-opacity-10 text-primary border border-primary px-2 py-1 rounded-pill">
+                                                @(item.Grado != null ? item.Grado.Nombre : "") - @(item.Seccion != null ? item.Seccion.Nombre : "")
+                                            </span>
+                                        </td>
+                                        <td class="small">
+                                            @item.NombreApoderado
+                                            @if(!string.IsNullOrEmpty(item.TelefonoApoderado)) {
+                                                <span class="d-block text-muted"><i class="bi bi-telephone me-1"></i>@item.TelefonoApoderado</span>
+                                            }
+                                        </td>
+                                        <td class="text-center pe-4">
+                                            <div class="btn-group btn-group-sm" role="group">
+                                                <a asp-action="EditarAlumno" asp-route-id="@item.AlumnoID" class="btn btn-outline-primary rounded-2 me-1" title="Editar">
+                                                    <i class="bi bi-pencil-fill"></i>
+                                                </a>
+                                                <button type="button" class="btn btn-outline-danger rounded-2" data-bs-toggle="modal" data-bs-target="#deleteModalAlumno_@item.AlumnoID" title="Eliminar">
+                                                    <i class="bi bi-trash-fill"></i>
+                                                </button>
+                                            </div>
+
+                                            <!-- Modal de Confirmación de Eliminación -->
+                                            <div class="modal fade" id="deleteModalAlumno_@item.AlumnoID" tabindex="-1" aria-hidden="true">
+                                                <div class="modal-dialog modal-dialog-centered">
+                                                    <div class="modal-content rounded-4 border-0 shadow">
+                                                        <div class="modal-header bg-danger text-white rounded-top-4">
+                                                            <h5 class="modal-title fw-bold"><i class="bi bi-exclamation-triangle-fill me-2"></i>Confirmar Eliminación</h5>
+                                                            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                                                        </div>
+                                                        <div class="modal-body text-start p-4">
+                                                            <p class="mb-1">¿Estás seguro de que deseas eliminar al alumno <strong>@(item.Usuario?.Nombres) @(item.Usuario?.Apellidos)</strong>?</p>                                                            <p class="text-muted small mb-0">Esta acción eliminará de forma permanente al estudiante y sus credenciales de acceso.</p>
+                                                        </div>
+                                                        <div class="modal-footer bg-light rounded-bottom-4">
+                                                            <button type="button" class="btn btn-secondary rounded-3" data-bs-dismiss="modal">Cancelar</button>
+                                                            <form asp-action="EliminarAlumno" asp-route-id="@item.AlumnoID" method="post" class="d-inline">
+                                                                @Html.AntiForgeryToken()
+                                                                <button type="submit" class="btn btn-danger rounded-3 fw-bold">
+                                                                    <i class="bi bi-trash-fill me-1"></i> Eliminar Definitivamente
+                                                                </button>
+                                                            </form>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                }
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

@@ -1,0 +1,223 @@
+﻿@model IE_FYA_Blackboard.Dtos.Docente.RegistrarAsistenciaDto
+
+@{
+    ViewData["Title"] = "Control de asistencia";
+}
+
+<div class="container-fluid px-4 py-4">
+
+    <div class="page-header">
+        <div>
+            <h1>Control de asistencia</h1>
+            <p>
+                Registra y consulta la asistencia de los alumnos de la sección.
+            </p>
+        </div>
+
+        <a asp-controller="Docente"
+           asp-action="Cursos"
+           class="btn btn-outline-dark">
+            Volver a cursos
+        </a>
+    </div>
+
+    @if (TempData["Mensaje"] != null)
+    {
+        <div class="alert alert-success attendance-alert">
+            <div class="fw-semibold">
+                @TempData["Mensaje"]
+            </div>
+
+            @if (TempData["ResumenAsistencia"] != null)
+            {
+                <div class="small mt-1">
+                    @TempData["ResumenAsistencia"]
+                </div>
+            }
+        </div>
+    }
+
+    @if (Model.TieneRegistroPrevio)
+    {
+        <div class="alert alert-info attendance-alert">
+            La asistencia de esta fecha ya fue registrada.
+            Los cambios realizados actualizarán la información existente.
+        </div>
+    }
+
+    <section class="attendance-panel">
+
+        <div class="attendance-panel-header">
+
+            <div>
+                <span class="attendance-eyebrow">
+                    Asignación académica
+                </span>
+
+                <h2>@Model.CursoNombre</h2>
+
+                <p>@Model.GradoSeccion</p>
+            </div>
+
+            <div class="attendance-date-block">
+                <span>Fecha seleccionada</span>
+                <strong>@Model.Fecha.ToString("dd/MM/yyyy")</strong>
+            </div>
+
+        </div>
+
+        <div class="attendance-toolbar">
+
+            <form asp-controller="Docente"
+                  asp-action="Asistencia"
+                  method="get"
+                  class="row g-3 align-items-end">
+
+                <input type="hidden"
+                       name="asignacionId"
+                       value="@Model.AsignacionID" />
+
+                <div class="col-md-4 col-lg-3">
+                    <label class="form-label">
+                        Consultar otra fecha
+                    </label>
+
+                    <input type="date"
+                           name="fecha"
+                           value="@Model.Fecha.ToString("yyyy-MM-dd")"
+                           class="form-control" />
+                </div>
+
+                <div class="col-md-auto">
+                    <button type="submit"
+                            class="btn btn-outline-dark">
+                        Consultar
+                    </button>
+                </div>
+
+            </form>
+
+        </div>
+
+        <div class="attendance-summary">
+
+            <div class="attendance-summary-item">
+                <span>Curso</span>
+                <strong>@Model.CursoNombre</strong>
+            </div>
+
+            <div class="attendance-summary-item">
+                <span>Sección</span>
+                <strong>@Model.GradoSeccion</strong>
+            </div>
+
+            <div class="attendance-summary-item">
+                <span>Fecha</span>
+                <strong>@Model.Fecha.ToString("dd/MM/yyyy")</strong>
+            </div>
+
+            <div class="attendance-summary-item">
+                <span>Total de alumnos</span>
+                <strong>@Model.Alumnos.Count</strong>
+            </div>
+
+        </div>
+
+        <form asp-controller="Docente"
+              asp-action="GuardarAsistencia"
+              method="post">
+
+            @Html.AntiForgeryToken()
+
+            <input asp-for="AsignacionID" type="hidden" />
+            <input asp-for="Fecha" type="hidden" />
+
+            <div class="table-responsive">
+
+                <table class="table attendance-table align-middle mb-0">
+
+                    <thead>
+                        <tr>
+                            <th style="width: 70px;">N.º</th>
+                            <th>Alumno</th>
+                            <th style="width: 220px;">Estado</th>
+                            <th>Observación</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        @for (var i = 0; i < Model.Alumnos.Count; i++)
+                        {
+                            <tr>
+                                <td class="attendance-number">
+                                    @(i + 1)
+                                </td>
+
+                                <td>
+                                    <div class="attendance-student">
+                                        @Model.Alumnos[i].NombreCompleto
+                                    </div>
+
+                                    <input asp-for="Alumnos[i].AlumnoID"
+                                           type="hidden" />
+
+                                    <input asp-for="Alumnos[i].NombreCompleto"
+                                           type="hidden" />
+                                </td>
+
+                                <td>
+                                    <select asp-for="Alumnos[i].Estado"
+                                            class="form-select attendance-status">
+
+                                        <option value="Presente">
+                                            Presente
+                                        </option>
+
+                                        <option value="Tardanza">
+                                            Tardanza
+                                        </option>
+
+                                        <option value="Ausente">
+                                            Ausente
+                                        </option>
+
+                                        <option value="Justificado">
+                                            Justificado
+                                        </option>
+
+                                    </select>
+                                </td>
+
+                                <td>
+                                    <input asp-for="Alumnos[i].Observacion"
+                                           class="form-control"
+                                           placeholder="Observación opcional" />
+                                </td>
+                            </tr>
+                        }
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <div class="attendance-panel-footer">
+
+                <div class="text-muted small">
+                    Verifique la información antes de guardar.
+                </div>
+
+                <button type="submit"
+                        class="btn btn-dark px-4">
+                    Guardar asistencia
+                </button>
+
+            </div>
+
+        </form>
+
+    </section>
+
+</div>

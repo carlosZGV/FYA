@@ -1,0 +1,836 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\services\\notaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:services\\notaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\services\\inotaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:services\\inotaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\services\\idocenteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:services\\idocenteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\repositories\\alumnorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:repositories\\alumnorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\repositories\\adminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:repositories\\adminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\models\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:models\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\models\\turnolimpiezadetalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:models\\turnolimpiezadetalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\models\\turnolimpieza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:models\\turnolimpieza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\models\\seccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:models\\seccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\models\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:models\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\models\\notas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:models\\notas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\models\\horario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:models\\horario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\models\\grado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:models\\grado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\models\\evaluacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:models\\evaluacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\models\\docente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:models\\docente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\models\\curso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:models\\curso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\models\\comunicado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:models\\comunicado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\models\\aula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:models\\aula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\models\\asistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:models\\asistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\models\\asignaciondocente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:models\\asignaciondocente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\models\\anotacionconducta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:models\\anotacionconducta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\dtos\\alumnodashboarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:dtos\\alumnodashboarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\dtos\\docente\\alumnolimpiezadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:dtos\\docente\\alumnolimpiezadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\dtos\\notaalumnodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:dtos\\notaalumnodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\dtos\\horariolistardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:dtos\\horariolistardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\dtos\\horarioeditardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:dtos\\horarioeditardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\dtos\\horariocreardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:dtos\\horariocreardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\dtos\\horarioalumnodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:dtos\\horarioalumnodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\dtos\\evaluaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:dtos\\evaluaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\dtos\\docenteregistrodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:dtos\\docenteregistrodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\dtos\\docenteeditardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:dtos\\docenteeditardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\dtos\\dashboardadmindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:dtos\\dashboardadmindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\dtos\\cursoasignadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:dtos\\cursoasignadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\dtos\\cursoalumnodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:dtos\\cursoalumnodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\dtos\\asistenciaalumnodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:dtos\\asistenciaalumnodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\dtos\\alumnomatriculadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:dtos\\alumnomatriculadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\dtos\\alumnoeditardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:dtos\\alumnoeditardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\controllers\\docentecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:controllers\\docentecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\controllers\\alumnocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:controllers\\alumnocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\views\\admin\\horarios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:views\\admin\\horarios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|g:\\progrmas_para_estudios\\cursos cibertec\\4.ciclo\\desarrollo de servicios web i\\examen\\3\\ie_fya_blackboard\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{50B7DB92-4D25-D252-172F-530049F2DF98}|IE_FYA_Blackboard.csproj|solutionrelative:views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NotaService.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Services\\NotaService.cs",
+              "RelativeDocumentMoniker": "Services\\NotaService.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Services\\NotaService.cs",
+              "RelativeToolTip": "Services\\NotaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:18:21.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "INotaService.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Services\\INotaService.cs",
+              "RelativeDocumentMoniker": "Services\\INotaService.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Services\\INotaService.cs",
+              "RelativeToolTip": "Services\\INotaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:18:19.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IDocenteService.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Services\\IDocenteService.cs",
+              "RelativeDocumentMoniker": "Services\\IDocenteService.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Services\\IDocenteService.cs",
+              "RelativeToolTip": "Services\\IDocenteService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:18:15.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AlumnoRepository.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Repositories\\AlumnoRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\AlumnoRepository.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Repositories\\AlumnoRepository.cs",
+              "RelativeToolTip": "Repositories\\AlumnoRepository.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:16:27.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Models\\Usuario.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Usuario.cs",
+              "RelativeToolTip": "Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:16:10.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TurnoLimpiezaDetalle.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\TurnoLimpiezaDetalle.cs",
+              "RelativeDocumentMoniker": "Models\\TurnoLimpiezaDetalle.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\TurnoLimpiezaDetalle.cs",
+              "RelativeToolTip": "Models\\TurnoLimpiezaDetalle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:16:08.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TurnoLimpieza.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\TurnoLimpieza.cs",
+              "RelativeDocumentMoniker": "Models\\TurnoLimpieza.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\TurnoLimpieza.cs",
+              "RelativeToolTip": "Models\\TurnoLimpieza.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:16:02.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Seccion.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Seccion.cs",
+              "RelativeDocumentMoniker": "Models\\Seccion.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Seccion.cs",
+              "RelativeToolTip": "Models\\Seccion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:16:03.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Rol.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Rol.cs",
+              "RelativeDocumentMoniker": "Models\\Rol.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Rol.cs",
+              "RelativeToolTip": "Models\\Rol.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:16:00.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Notas.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Notas.cs",
+              "RelativeDocumentMoniker": "Models\\Notas.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Notas.cs",
+              "RelativeToolTip": "Models\\Notas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:15:58.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Horario.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Horario.cs",
+              "RelativeDocumentMoniker": "Models\\Horario.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Horario.cs",
+              "RelativeToolTip": "Models\\Horario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:15:56.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Evaluacion.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Evaluacion.cs",
+              "RelativeDocumentMoniker": "Models\\Evaluacion.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Evaluacion.cs",
+              "RelativeToolTip": "Models\\Evaluacion.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:15:51.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:15:49.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminRepository.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Repositories\\AdminRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\AdminRepository.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Repositories\\AdminRepository.cs",
+              "RelativeToolTip": "Repositories\\AdminRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T00:24:25.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Docente.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Docente.cs",
+              "RelativeDocumentMoniker": "Models\\Docente.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Docente.cs",
+              "RelativeToolTip": "Models\\Docente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:15:48.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Alumno.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Alumno.cs",
+              "RelativeDocumentMoniker": "Models\\Alumno.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Alumno.cs",
+              "RelativeToolTip": "Models\\Alumno.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T00:17:20.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Curso.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Curso.cs",
+              "RelativeDocumentMoniker": "Models\\Curso.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Curso.cs",
+              "RelativeToolTip": "Models\\Curso.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:15:47.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Comunicado.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Comunicado.cs",
+              "RelativeDocumentMoniker": "Models\\Comunicado.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Comunicado.cs",
+              "RelativeToolTip": "Models\\Comunicado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:15:35.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Aula.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Aula.cs",
+              "RelativeDocumentMoniker": "Models\\Aula.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Aula.cs",
+              "RelativeToolTip": "Models\\Aula.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:15:24.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Asistencia.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Asistencia.cs",
+              "RelativeDocumentMoniker": "Models\\Asistencia.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Asistencia.cs",
+              "RelativeToolTip": "Models\\Asistencia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:15:20.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AsignacionDocente.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\AsignacionDocente.cs",
+              "RelativeDocumentMoniker": "Models\\AsignacionDocente.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\AsignacionDocente.cs",
+              "RelativeToolTip": "Models\\AsignacionDocente.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:15:17.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AnotacionConducta.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\AnotacionConducta.cs",
+              "RelativeDocumentMoniker": "Models\\AnotacionConducta.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\AnotacionConducta.cs",
+              "RelativeToolTip": "Models\\AnotacionConducta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:15:16.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AlumnoLimpiezaDto.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\Docente\\AlumnoLimpiezaDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\Docente\\AlumnoLimpiezaDto.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\Docente\\AlumnoLimpiezaDto.cs",
+              "RelativeToolTip": "Dtos\\Docente\\AlumnoLimpiezaDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:14:52.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Grado.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Grado.cs",
+              "RelativeDocumentMoniker": "Models\\Grado.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Models\\Grado.cs",
+              "RelativeToolTip": "Models\\Grado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T00:17:40.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "NotaAlumnoDto.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\NotaAlumnoDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\NotaAlumnoDto.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\NotaAlumnoDto.cs",
+              "RelativeToolTip": "Dtos\\NotaAlumnoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:14:45.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\LoginDto.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\LoginDto.cs",
+              "RelativeToolTip": "Dtos\\LoginDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:14:43.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "HorarioListarDto.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\HorarioListarDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\HorarioListarDto.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\HorarioListarDto.cs",
+              "RelativeToolTip": "Dtos\\HorarioListarDto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:14:42.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "HorarioEditarDto.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\HorarioEditarDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\HorarioEditarDto.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\HorarioEditarDto.cs",
+              "RelativeToolTip": "Dtos\\HorarioEditarDto.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:14:40.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "HorarioAlumnoDto.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\HorarioAlumnoDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\HorarioAlumnoDto.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\HorarioAlumnoDto.cs",
+              "RelativeToolTip": "Dtos\\HorarioAlumnoDto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA9wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:14:37.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "EvaluacionDto.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\EvaluacionDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\EvaluacionDto.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\EvaluacionDto.cs",
+              "RelativeToolTip": "Dtos\\EvaluacionDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:14:35.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AlumnoDashboardDto.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\AlumnoDashboardDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\AlumnoDashboardDto.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\AlumnoDashboardDto.cs",
+              "RelativeToolTip": "Dtos\\AlumnoDashboardDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:14:18.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DocenteEditarDto.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\DocenteEditarDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\DocenteEditarDto.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\DocenteEditarDto.cs",
+              "RelativeToolTip": "Dtos\\DocenteEditarDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:14:31.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CursoAsignadoDto.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\CursoAsignadoDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\CursoAsignadoDto.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\CursoAsignadoDto.cs",
+              "RelativeToolTip": "Dtos\\CursoAsignadoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:14:29.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CursoAlumnoDto.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\CursoAlumnoDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\CursoAlumnoDto.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\CursoAlumnoDto.cs",
+              "RelativeToolTip": "Dtos\\CursoAlumnoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:14:27.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "AsistenciaAlumnoDto.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\AsistenciaAlumnoDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\AsistenciaAlumnoDto.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\AsistenciaAlumnoDto.cs",
+              "RelativeToolTip": "Dtos\\AsistenciaAlumnoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:14:26.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AlumnoEditarDto.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\AlumnoEditarDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\AlumnoEditarDto.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\AlumnoEditarDto.cs",
+              "RelativeToolTip": "Dtos\\AlumnoEditarDto.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T02:14:19.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "HorarioCrearDto.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\HorarioCrearDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\HorarioCrearDto.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\HorarioCrearDto.cs",
+              "RelativeToolTip": "Dtos\\HorarioCrearDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T00:17:07.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T00:16:47.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T00:16:57.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DocenteRegistroDto.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\DocenteRegistroDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\DocenteRegistroDto.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\DocenteRegistroDto.cs",
+              "RelativeToolTip": "Dtos\\DocenteRegistroDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T00:17:03.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "DocenteController.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Controllers\\DocenteController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DocenteController.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Controllers\\DocenteController.cs",
+              "RelativeToolTip": "Controllers\\DocenteController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T00:16:44.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DashboardAdminDto.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\DashboardAdminDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\DashboardAdminDto.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\DashboardAdminDto.cs",
+              "RelativeToolTip": "Dtos\\DashboardAdminDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T00:17:02.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAcBAAAAAAAAAAAAAKUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T00:16:35.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T00:16:41.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AlumnoMatriculaDto.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\AlumnoMatriculaDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\AlumnoMatriculaDto.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Dtos\\AlumnoMatriculaDto.cs",
+              "RelativeToolTip": "Dtos\\AlumnoMatriculaDto.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T00:16:59.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "AlumnoController.cs",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Controllers\\AlumnoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AlumnoController.cs",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Controllers\\AlumnoController.cs",
+              "RelativeToolTip": "Controllers\\AlumnoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T00:16:43.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Horarios.cshtml",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Views\\Admin\\Horarios.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Horarios.cshtml",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Views\\Admin\\Horarios.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Horarios.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-30T00:25:02.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Index.cshtml",
+              "ToolTip": "G:\\Progrmas_Para_Estudios\\Cursos cibertec\\4.Ciclo\\DESARROLLO DE SERVICIOS WEB I\\examen\\3\\IE_FYA_Blackboard\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAACCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-30T00:21:52.354Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

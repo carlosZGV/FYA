@@ -1,0 +1,361 @@
+﻿@model IE_FYA_Blackboard.Dtos.Docente.EvaluacionesViewDto
+
+@{
+    ViewData["Title"] = "Evaluaciones";
+
+    var totalEvaluaciones = Model.Evaluaciones.Count;
+
+    var pesoPorBimestre = Model.Evaluaciones
+        .GroupBy(e => e.Bimestre)
+        .ToDictionary(
+            grupo => grupo.Key,
+            grupo => grupo.Sum(e => e.Peso));
+}
+
+<div class="container-fluid px-4 py-4">
+
+    <div class="page-header">
+
+        <div>
+            <h1>Evaluaciones</h1>
+
+            <p>
+                Administra las evaluaciones y calificaciones de
+                @Model.CursoNombre · @Model.GradoSeccion
+            </p>
+        </div>
+
+        <a asp-controller="Docente"
+           asp-action="Cursos"
+           class="btn btn-outline-dark">
+            Volver a cursos
+        </a>
+
+    </div>
+
+    @if (TempData["Mensaje"] != null)
+    {
+        <div class="alert alert-success">
+            @TempData["Mensaje"]
+        </div>
+    }
+
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">
+            @TempData["Error"]
+        </div>
+    }
+
+    <div class="row g-4">
+
+        <div class="col-lg-4">
+
+            <section class="content-panel">
+
+                <div class="content-panel-header">
+
+                    <div>
+                        <h2>Nueva evaluación</h2>
+                        <span>Registra una actividad académica</span>
+                    </div>
+
+                </div>
+
+                <div class="p-4">
+
+                    <form asp-controller="Docente"
+                          asp-action="CrearEvaluacion"
+                          method="post">
+
+                        @Html.AntiForgeryToken()
+
+                        <input asp-for="NuevaEvaluacion.AsignacionID"
+                               type="hidden" />
+
+                        <div asp-validation-summary="ModelOnly"
+                             class="alert alert-danger">
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label asp-for="NuevaEvaluacion.Nombre"
+                                   class="form-label fw-semibold">
+                                Nombre
+                            </label>
+
+                            <input asp-for="NuevaEvaluacion.Nombre"
+                                   class="form-control"
+                                   placeholder="Ej. Examen parcial" />
+
+                            <span asp-validation-for="NuevaEvaluacion.Nombre"
+                                  class="text-danger small">
+                            </span>
+
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label asp-for="NuevaEvaluacion.Tipo"
+                                   class="form-label fw-semibold">
+                                Tipo
+                            </label>
+
+                            <select asp-for="NuevaEvaluacion.Tipo"
+                                    class="form-select">
+
+                                <option value="">Seleccione</option>
+                                <option value="Examen">Examen</option>
+                                <option value="Práctica">Práctica</option>
+                                <option value="Tarea">Tarea</option>
+                                <option value="Proyecto">Proyecto</option>
+                                <option value="Participación">Participación</option>
+
+                            </select>
+
+                            <span asp-validation-for="NuevaEvaluacion.Tipo"
+                                  class="text-danger small">
+                            </span>
+
+                        </div>
+
+                        <div class="row g-3">
+
+                            <div class="col-md-6">
+
+                                <label asp-for="NuevaEvaluacion.Bimestre"
+                                       class="form-label fw-semibold">
+                                    Bimestre
+                                </label>
+
+                                <select asp-for="NuevaEvaluacion.Bimestre"
+                                        class="form-select">
+
+                                    <option value="1">1.º</option>
+                                    <option value="2">2.º</option>
+                                    <option value="3">3.º</option>
+                                    <option value="4">4.º</option>
+
+                                </select>
+
+                            </div>
+
+                            <div class="col-md-6">
+
+                                <label asp-for="NuevaEvaluacion.Peso"
+                                       class="form-label fw-semibold">
+                                    Peso (%)
+                                </label>
+
+                                <input asp-for="NuevaEvaluacion.Peso"
+                                       type="number"
+                                       min="0.01"
+                                       max="100"
+                                       step="0.01"
+                                       class="form-control"
+                                       placeholder="0.00" />
+
+                                <span asp-validation-for="NuevaEvaluacion.Peso"
+                                      class="text-danger small">
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="mt-3 mb-4">
+
+                            <label asp-for="NuevaEvaluacion.Fecha"
+                                   class="form-label fw-semibold">
+                                Fecha
+                            </label>
+
+                            <input asp-for="NuevaEvaluacion.Fecha"
+                                   type="date"
+                                   class="form-control" />
+
+                        </div>
+
+                        <button type="submit"
+                                class="btn btn-dark w-100">
+                            Registrar evaluación
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <div class="col-lg-8">
+
+            <section class="content-panel">
+
+                <div class="content-panel-header">
+
+                    <div>
+                        <h2>Evaluaciones registradas</h2>
+
+                        <span>
+                            @totalEvaluaciones
+                            @(totalEvaluaciones == 1
+                                ? "evaluación"
+                                : "evaluaciones")
+                        </span>
+                    </div>
+
+                </div>
+
+                <div class="evaluation-summary">
+
+                    @for (var bimestre = 1; bimestre <= 4; bimestre++)
+                    {
+                        var peso = pesoPorBimestre.TryGetValue(
+                            bimestre,
+                            out var pesoActual)
+                                ? pesoActual
+                                : 0;
+
+                        <div class="evaluation-summary-item">
+
+                            <span>
+                                @($"{bimestre}.º bimestre")
+                            </span>
+
+                            <strong>
+                                @peso.ToString("0.##")%
+                            </strong>
+
+                        </div>
+                    }
+
+                </div>
+
+                @if (!Model.Evaluaciones.Any())
+                {
+                    <div class="empty-state">
+
+                        <h3>No hay evaluaciones registradas</h3>
+
+                        <p>
+                            Utiliza el formulario para registrar
+                            la primera evaluación del curso.
+                        </p>
+
+                    </div>
+                }
+                else
+                {
+                    <div class="table-responsive">
+
+                        <table class="table course-table align-middle mb-0">
+
+                            <thead>
+
+                                <tr>
+                                    <th>Evaluación</th>
+                                    <th>Tipo</th>
+                                    <th>Bimestre</th>
+                                    <th>Peso</th>
+                                    <th>Fecha</th>
+                                    <th>Notas</th>
+                                    <th class="text-end">Acciones</th>
+                                </tr>
+
+                            </thead>
+
+                            <tbody>
+
+                                @foreach (var evaluacion in Model.Evaluaciones)
+                                {
+                                    <tr>
+
+                                        <td>
+
+                                            <div class="course-name">
+                                                @evaluacion.Nombre
+                                            </div>
+
+                                            <div class="course-code">
+                                                Evaluación #@evaluacion.EvaluacionID
+                                            </div>
+
+                                        </td>
+
+                                        <td>
+                                            @evaluacion.Tipo
+                                        </td>
+
+                                        <td>
+                                            @($"{evaluacion.Bimestre}.º")
+                                        </td>
+
+                                        <td>
+                                            @evaluacion.Peso.ToString("0.##")%
+                                        </td>
+
+                                        <td>
+
+                                            @(evaluacion.Fecha.HasValue
+                                                ? evaluacion.Fecha.Value
+                                                    .ToString("dd/MM/yyyy")
+                                                : "Sin fecha")
+
+                                        </td>
+
+                                        <td>
+
+                                            @if (evaluacion.CantidadNotasRegistradas > 0)
+                                            {
+                                                <span class="status-badge status-complete">
+
+                                                    @evaluacion.CantidadNotasRegistradas
+                                                    registrada(s)
+
+                                                </span>
+                                            }
+                                            else
+                                            {
+                                                <span class="status-badge status-pending">
+                                                    Pendiente
+                                                </span>
+                                            }
+
+                                        </td>
+
+                                        <td class="text-end">
+
+                                            <a asp-controller="Docente"
+                                               asp-action="Notas"
+                                               asp-route-evaluacionId="@evaluacion.EvaluacionID"
+                                               class="btn btn-sm btn-dark">
+
+                                                Registrar notas
+
+                                            </a>
+
+                                        </td>
+
+                                    </tr>
+                                }
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+                }
+
+            </section>
+
+        </div>
+
+    </div>
+
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

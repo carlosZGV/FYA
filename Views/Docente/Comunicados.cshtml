@@ -1,0 +1,293 @@
+﻿@model IE_FYA_Blackboard.Dtos.Docente.ComunicadosViewDto
+
+@{
+    ViewData["Title"] = "Comunicados";
+}
+
+<div class="container-fluid px-4 py-4">
+
+    <div class="page-header">
+        <div>
+            <h1>Comunicados</h1>
+            <p>
+                Publica y administra avisos para
+                @Model.GradoSeccion.
+            </p>
+        </div>
+
+        <a asp-controller="Docente"
+           asp-action="Cursos"
+           class="btn btn-outline-dark">
+            Volver a cursos
+        </a>
+    </div>
+
+    @if (TempData["Mensaje"] != null)
+    {
+        <div class="alert alert-success">
+            @TempData["Mensaje"]
+        </div>
+    }
+
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">
+            @TempData["Error"]
+        </div>
+    }
+
+    <div class="row g-4">
+
+        <div class="col-lg-4">
+
+            <section class="content-panel">
+
+                <div class="content-panel-header">
+                    <div>
+                        <h2>Nuevo comunicado</h2>
+                        <span>Complete la información del aviso</span>
+                    </div>
+                </div>
+
+                <div class="p-4">
+
+                    <form asp-controller="Docente"
+                          asp-action="CrearComunicado"
+                          method="post">
+
+                        @Html.AntiForgeryToken()
+
+                        <input asp-for="NuevoComunicado.SeccionID"
+                               type="hidden" />
+
+                        <div asp-validation-summary="ModelOnly"
+                             class="alert alert-danger">
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="NuevoComunicado.Titulo"
+                                   class="form-label fw-semibold">
+                                Título
+                            </label>
+
+                            <input asp-for="NuevoComunicado.Titulo"
+                                   class="form-control"
+                                   placeholder="Ingrese el título del comunicado" />
+
+                            <span asp-validation-for="NuevoComunicado.Titulo"
+                                  class="text-danger small">
+                            </span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="NuevoComunicado.Contenido"
+                                   class="form-label fw-semibold">
+                                Contenido
+                            </label>
+
+                            <textarea asp-for="NuevoComunicado.Contenido"
+                                      rows="7"
+                                      class="form-control"
+                                      placeholder="Escriba el contenido del comunicado"></textarea>
+
+                            <span asp-validation-for="NuevoComunicado.Contenido"
+                                  class="text-danger small">
+                            </span>
+                        </div>
+
+                        <div class="form-check mb-3">
+                            <input asp-for="NuevoComunicado.EsImportante"
+                                   class="form-check-input" />
+
+                            <label asp-for="NuevoComunicado.EsImportante"
+                                   class="form-check-label">
+                                Marcar como importante
+                            </label>
+                        </div>
+
+                        <div class="mb-4">
+                            <label asp-for="NuevoComunicado.FechaExpiracion"
+                                   class="form-label fw-semibold">
+                                Fecha de expiración
+                            </label>
+
+                            <input asp-for="NuevoComunicado.FechaExpiracion"
+                                   type="datetime-local"
+                                   class="form-control" />
+
+                            <div class="form-text">
+                                Campo opcional. Después de esta fecha el aviso puede
+                                considerarse vencido.
+                            </div>
+                        </div>
+
+                        <button type="submit"
+                                class="btn btn-dark w-100">
+                            Publicar comunicado
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <div class="col-lg-8">
+
+            <section class="content-panel">
+
+                <div class="content-panel-header">
+                    <div>
+                        <h2>Comunicados publicados</h2>
+
+                        <span>
+                            @Model.Comunicados.Count
+                            @(Model.Comunicados.Count == 1
+                                ? "comunicado"
+                                : "comunicados")
+                        </span>
+                    </div>
+                </div>
+
+                @if (!Model.Comunicados.Any())
+                {
+                    <div class="empty-state">
+                        <h3>No hay comunicados publicados</h3>
+                        <p>
+                            Los comunicados creados para esta sección aparecerán aquí.
+                        </p>
+                    </div>
+                }
+                else
+                {
+                    <div class="announcement-list">
+
+                        @foreach (var comunicado in Model.Comunicados)
+                        {
+                            var fechaValida =
+                                comunicado.FechaPublicacion != DateTime.MinValue;
+
+                            var expirado =
+                                comunicado.FechaExpiracion.HasValue &&
+                                comunicado.FechaExpiracion.Value < DateTime.Now;
+
+                            <article class="announcement-item">
+
+                                <div class="announcement-main">
+
+                                    <div class="announcement-heading">
+
+                                        <div>
+                                            <h3>
+                                                @comunicado.Titulo
+                                            </h3>
+
+                                            <div class="announcement-badges">
+
+                                                @if (comunicado.EsImportante)
+                                                {
+                                                    <span class="announcement-badge announcement-important">
+                                                        Importante
+                                                    </span>
+                                                }
+
+                                                <span class="announcement-badge @(comunicado.Activo
+                                                                                                        ? "announcement-active"
+                                                                                                        : "announcement-inactive")">
+
+                                                    @(comunicado.Activo
+                                                        ? "Activo"
+                                                        : "Inactivo")
+                                                </span>
+
+                                                @if (expirado)
+                                                {
+                                                    <span class="announcement-badge announcement-expired">
+                                                        Vencido
+                                                    </span>
+                                                }
+
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                    <p class="announcement-content">
+                                        @comunicado.Contenido
+                                    </p>
+
+                                    <div class="announcement-meta">
+
+                                        <div>
+                                            <span>Publicado</span>
+
+                                            <strong>
+                                                @(fechaValida
+                                                    ? comunicado.FechaPublicacion
+                                                        .ToString("dd/MM/yyyy HH:mm")
+                                                    : "Fecha no disponible")
+                                            </strong>
+                                        </div>
+
+                                        <div>
+                                            <span>Expiración</span>
+
+                                            <strong>
+                                                @(comunicado.FechaExpiracion.HasValue
+                                                    ? comunicado.FechaExpiracion.Value
+                                                        .ToString("dd/MM/yyyy HH:mm")
+                                                    : "Sin fecha de expiración")
+                                            </strong>
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="announcement-actions">
+
+                                    <form asp-controller="Docente"
+                                          asp-action="CambiarEstadoComunicado"
+                                          method="post">
+
+                                        @Html.AntiForgeryToken()
+
+                                        <input type="hidden"
+                                               name="comunicadoId"
+                                               value="@comunicado.ComunicadoID" />
+
+                                        <input type="hidden"
+                                               name="seccionId"
+                                               value="@Model.SeccionID" />
+
+                                        <button type="submit"
+                                                class="btn btn-sm @(comunicado.Activo? "btn-outline-danger" : "btn-outline-success")">
+
+                                            @(comunicado.Activo
+                                                ? "Desactivar"
+                                                : "Activar")
+                                        </button>
+
+                                    </form>
+
+                                </div>
+
+                            </article>
+                        }
+
+                    </div>
+                }
+
+            </section>
+
+        </div>
+
+    </div>
+
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

@@ -1,0 +1,78 @@
+@model IE_FYA_Blackboard.Dtos.HorarioCrearDto
+
+@{
+    ViewData["Title"] = "Asignar Nuevo Horario";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-8 col-lg-7">
+        <div class="card shadow border-0 rounded-4">
+            <div class="card-header bg-primary text-white p-4 rounded-top-4">
+                <h4 class="mb-0 fw-bold"><i class="bi bi-calendar-plus-fill me-2"></i>Asignar Nuevo Horario de Clase</h4>
+            </div>
+            <div class="card-body p-4">
+                <form asp-action="CrearHorario" method="post">
+                    @Html.AntiForgeryToken()
+                    <div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+
+                    <div class="mb-3">
+                        <label asp-for="DocenteID" class="form-label fw-semibold">Profesor / Docente</label>
+                        <select asp-for="DocenteID" class="form-select form-select-lg" asp-items="ViewBag.Docentes">
+                            <option value="">-- Seleccionar Docente --</option>
+                        </select>
+                        <span asp-validation-for="DocenteID" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="CursoID" class="form-label fw-semibold">Curso a Dictar</label>
+                        <select asp-for="CursoID" class="form-select form-select-lg" asp-items="ViewBag.Cursos">
+                            <option value="">-- Seleccionar Curso --</option>
+                        </select>
+                        <span asp-validation-for="CursoID" class="text-danger small"></span>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label asp-for="DiaSemana" class="form-label fw-semibold">Día de la Semana</label>
+                            <select asp-for="DiaSemana" class="form-select" asp-items="ViewBag.Dias"></select>
+                            <span asp-validation-for="DiaSemana" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="AulaID" class="form-label fw-semibold">Aula Física</label>
+                            <select asp-for="AulaID" class="form-select" asp-items="ViewBag.Aulas">
+                                <option value="">-- Seleccionar Aula --</option>
+                            </select>
+                            <span asp-validation-for="AulaID" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-6">
+                            <label asp-for="HoraInicio" class="form-label fw-semibold">Hora de Inicio</label>
+                            <input asp-for="HoraInicio" class="form-control" type="time" />
+                            <span asp-validation-for="HoraInicio" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="HoraFin" class="form-label fw-semibold">Hora de Término</label>
+                            <input asp-for="HoraFin" class="form-control" type="time" />
+                            <span asp-validation-for="HoraFin" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="d-flex gap-2 justify-content-end">
+                        <a asp-action="Horarios" class="btn btn-outline-secondary btn-lg rounded-3 fw-semibold">
+                            <i class="bi bi-x-circle me-1"></i>Cancelar
+                        </a>
+                        <button type="submit" class="btn btn-primary btn-lg rounded-3 fw-bold">
+                            <i class="bi bi-save me-2"></i>Guardar Horario
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

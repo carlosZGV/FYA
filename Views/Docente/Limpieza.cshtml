@@ -1,0 +1,360 @@
+﻿@model IE_FYA_Blackboard.Dtos.Docente.LimpiezaViewDto
+
+@{
+    ViewData["Title"] = "Gestor de limpieza";
+    var seleccionados = Model.AlumnosSeleccionados?.Count ?? 0;
+}
+
+<div class="container-fluid px-4 py-4">
+
+    <div class="page-header">
+        <div>
+            <h1>Gestor de limpieza</h1>
+            <p>
+                Organiza los grupos responsables de limpieza para
+                @Model.GradoSeccion.
+            </p>
+        </div>
+
+        <a asp-controller="Docente"
+           asp-action="Cursos"
+           class="btn btn-outline-dark">
+            Volver a cursos
+        </a>
+    </div>
+
+    @if (TempData["Mensaje"] != null)
+    {
+        <div class="alert alert-success">
+            @TempData["Mensaje"]
+        </div>
+    }
+
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">
+            @TempData["Error"]
+        </div>
+    }
+
+    <div class="cleaning-summary mb-4">
+
+        <div class="cleaning-summary-item">
+            <span>Sección</span>
+            <strong>@Model.GradoSeccion</strong>
+        </div>
+
+        <div class="cleaning-summary-item">
+            <span>Fecha seleccionada</span>
+            <strong>@Model.Fecha.ToString("dd/MM/yyyy")</strong>
+        </div>
+
+        <div class="cleaning-summary-item">
+            <span>Alumnos disponibles</span>
+            <strong>@Model.AlumnosDisponibles.Count</strong>
+        </div>
+
+        <div class="cleaning-summary-item">
+            <span>Seleccionados</span>
+            <strong id="selectedCounter">@seleccionados / 3</strong>
+        </div>
+
+    </div>
+
+    <div class="row g-4">
+
+        <div class="col-lg-5">
+
+            <section class="content-panel">
+
+                <div class="content-panel-header">
+                    <div>
+                        <h2>Asignar nuevo turno</h2>
+                        <span>Seleccione exactamente tres alumnos</span>
+                    </div>
+                </div>
+
+                <div class="p-4">
+
+                    <form asp-controller="Docente"
+                          asp-action="GenerarLimpiezaAleatoria"
+                          method="post"
+                          class="mb-4">
+
+                        @Html.AntiForgeryToken()
+
+                        <input type="hidden"
+                               name="seccionId"
+                               value="@Model.SeccionID" />
+
+                        <input type="hidden"
+                               name="fecha"
+                               value="@Model.Fecha.ToString("yyyy-MM-dd")" />
+
+                        <button type="submit"
+                                class="btn btn-outline-dark w-100">
+                            Generar grupo automáticamente
+                        </button>
+
+                    </form>
+
+                    <form asp-controller="Docente"
+                          asp-action="GuardarTurnoLimpieza"
+                          method="post">
+
+                        @Html.AntiForgeryToken()
+
+                        <input asp-for="SeccionID" type="hidden" />
+
+                        <div class="mb-4">
+                            <label asp-for="Fecha"
+                                   class="form-label fw-semibold">
+                                Fecha del turno
+                            </label>
+
+                            <input asp-for="Fecha"
+                                   type="date"
+                                   class="form-control" />
+                        </div>
+
+                        @if (!Model.AlumnosDisponibles.Any())
+                        {
+                            <div class="empty-state py-4">
+                                <h3>No hay alumnos disponibles</h3>
+                                <p>
+                                    La sección seleccionada no tiene alumnos registrados.
+                                </p>
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="cleaning-student-grid">
+
+                                @foreach (var alumno in Model.AlumnosDisponibles)
+                                {
+                                    var seleccionado =
+                                        Model.AlumnosSeleccionados.Contains(alumno.AlumnoID);
+
+                                    <label class="cleaning-student-card @(seleccionado ? "is-selected" : "")">
+
+                                        <input type="checkbox"
+                                               name="AlumnosSeleccionados"
+                                               value="@alumno.AlumnoID"
+                                               checked="@seleccionado"
+                                               class="cleaning-checkbox" />
+
+                                        <span class="cleaning-checkmark">
+                                            ✓
+                                        </span>
+
+                                        <span class="cleaning-student-info">
+                                            <strong>@alumno.NombreCompleto</strong>
+                                            <small>Alumno de la sección</small>
+                                        </span>
+
+                                    </label>
+                                }
+
+                            </div>
+                        }
+
+                        <div class="cleaning-form-footer mt-4">
+
+                            <span class="text-muted small">
+                                El turno debe estar compuesto por tres alumnos.
+                            </span>
+
+                            <button type="submit"
+                                    class="btn btn-dark px-4"
+                                    id="saveCleaningButton"
+                                    disabled="@(seleccionados != 3)">
+                                Guardar turno
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <div class="col-lg-7">
+
+            <section class="content-panel">
+
+                <div class="content-panel-header">
+                    <div>
+                        <h2>Turnos registrados</h2>
+
+                        <span>
+                            @Model.TurnosRegistrados.Count
+                            @(Model.TurnosRegistrados.Count == 1
+                                ? "turno"
+                                : "turnos")
+                        </span>
+                    </div>
+                </div>
+
+                @if (!Model.TurnosRegistrados.Any())
+                {
+                    <div class="empty-state">
+                        <h3>No existen turnos registrados</h3>
+                        <p>
+                            Los grupos asignados aparecerán aquí.
+                        </p>
+                    </div>
+                }
+                else
+                {
+                    <div class="table-responsive">
+
+                        <table class="table course-table align-middle mb-0">
+
+                            <thead>
+                                <tr>
+                                    <th>Fecha</th>
+                                    <th>Grupo asignado</th>
+                                    <th style="width: 170px;">Estado</th>
+                                    <th>Observación</th>
+                                    <th class="text-end">Acción</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                @foreach (var turno in Model.TurnosRegistrados)
+                                {
+                                    <tr>
+                                        <form asp-controller="Docente"
+                                              asp-action="ActualizarTurnoLimpieza"
+                                              method="post">
+
+                                            @Html.AntiForgeryToken()
+
+                                            <input type="hidden"
+                                                   name="turnoId"
+                                                   value="@turno.TurnoID" />
+
+                                            <input type="hidden"
+                                                   name="seccionId"
+                                                   value="@Model.SeccionID" />
+
+                                            <td>
+                                                <strong>
+                                                    @turno.Fecha.ToString("dd/MM/yyyy")
+                                                </strong>
+                                            </td>
+
+                                            <td>
+                                                <div class="cleaning-group-list">
+
+                                                    @for (var i = 0; i < turno.Alumnos.Count; i++)
+                                                    {
+                                                        <div class="cleaning-group-member">
+                                                            <span>@(i + 1)</span>
+                                                            @turno.Alumnos[i]
+                                                        </div>
+                                                    }
+
+                                                </div>
+                                            </td>
+
+                                            <td>
+                                                <select name="estado"
+                                                        class="form-select form-select-sm">
+
+                                                    <option value="Pendiente"
+                                                            selected="@(turno.Estado == "Pendiente")">
+                                                        Pendiente
+                                                    </option>
+
+                                                    <option value="Cumplido"
+                                                            selected="@(turno.Estado == "Cumplido")">
+                                                        Cumplido
+                                                    </option>
+
+                                                    <option value="Incumplido"
+                                                            selected="@(turno.Estado == "Incumplido")">
+                                                        Incumplido
+                                                    </option>
+
+                                                    <option value="Justificado"
+                                                            selected="@(turno.Estado == "Justificado")">
+                                                        Justificado
+                                                    </option>
+
+                                                </select>
+                                            </td>
+
+                                            <td>
+                                                <input type="text"
+                                                       name="observacion"
+                                                       value="@turno.Observacion"
+                                                       class="form-control form-control-sm"
+                                                       placeholder="Observación opcional" />
+                                            </td>
+
+                                            <td class="text-end">
+                                                <button type="submit"
+                                                        class="btn btn-sm btn-dark">
+                                                    Guardar
+                                                </button>
+                                            </td>
+
+                                        </form>
+                                    </tr>
+                                }
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+                }
+
+            </section>
+
+        </div>
+
+    </div>
+
+</div>
+
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const checkboxes = document.querySelectorAll(".cleaning-checkbox");
+            const counter = document.getElementById("selectedCounter");
+            const saveButton = document.getElementById("saveCleaningButton");
+
+            function updateSelection() {
+                const checked = document.querySelectorAll(
+                    ".cleaning-checkbox:checked"
+                );
+
+                counter.textContent = `${checked.length} / 3`;
+
+                checkboxes.forEach(function (checkbox) {
+                    const card = checkbox.closest(".cleaning-student-card");
+                    card.classList.toggle("is-selected", checkbox.checked);
+                });
+
+                saveButton.disabled = checked.length !== 3;
+
+                checkboxes.forEach(function (checkbox) {
+                    checkbox.disabled =
+                        checked.length >= 3 && !checkbox.checked;
+                });
+            }
+
+            checkboxes.forEach(function (checkbox) {
+                checkbox.addEventListener("change", updateSelection);
+            });
+
+            updateSelection();
+        });
+    </script>
+}

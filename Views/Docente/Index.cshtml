@@ -1,0 +1,154 @@
+@{
+    ViewData["Title"] = "Panel Docente";
+    var nombreDocente = Context.Session.GetString("UsuarioNombre") ?? "Docente";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h3 class="fw-bold text-dark mb-1"><i class="bi bi-speedometer2 me-2 text-primary"></i>Panel de Control Docente</h3>
+        <p class="text-muted mb-0">Bienvenido, <strong>Prof. @nombreDocente</strong>. Administra tus cursos, asistencias y evaluaciones.</p>
+    </div>
+    <div>
+        <a asp-controller="Docente" asp-action="Cursos" class="btn btn-dark rounded-3 shadow-sm fw-bold px-4">
+            <i class="bi bi-journal-bookmark-fill me-2 text-warning"></i>Ver Cursos Asignados
+        </a>
+    </div>
+</div>
+
+<!-- Tarjetas de Resumen General -->
+<div class="row g-4 mb-4">
+    <div class="col-md-3">
+        <div class="card border-0 shadow-sm rounded-4 bg-primary text-white p-3">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <span class="text-white-50 small d-block mb-1">Asignaciones Académicas</span>
+                    <h5 class="fw-bold mb-0">Cursos y Secciones</h5>
+                </div>
+                <div class="fs-1 text-white-50"><i class="bi bi-journal-check"></i></div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card border-0 shadow-sm rounded-4 bg-success text-white p-3">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <span class="text-white-50 small d-block mb-1">Control Diario</span>
+                    <h5 class="fw-bold mb-0">Asistencia</h5>
+                </div>
+                <div class="fs-1 text-white-50"><i class="bi bi-calendar-check"></i></div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card border-0 shadow-sm rounded-4 bg-warning text-dark p-3">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <span class="text-dark-50 small d-block mb-1">Calificaciones</span>
+                    <h5 class="fw-bold mb-0">Notas y Promedios</h5>
+                </div>
+                <div class="fs-1 text-dark-50"><i class="bi bi-file-earmark-spreadsheet"></i></div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card border-0 shadow-sm rounded-4 bg-dark text-white p-3">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <span class="text-white-50 small d-block mb-1">Seguimiento</span>
+                    <h5 class="fw-bold mb-0">Secciones y Conducta</h5>
+                </div>
+                <div class="fs-1 text-warning"><i class="bi bi-person-workspace"></i></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-8">
+        <div class="card shadow-sm border-0 rounded-4">
+            <div class="card-header bg-white border-0 pt-4 px-4">
+                <h5 class="fw-bold mb-0"><i class="bi bi-sliders me-2 text-primary"></i>Herramientas del Profesor</h5>
+            </div>
+            <div class="card-body p-4">
+                <div class="list-group list-group-flush">
+                    <a asp-controller="Docente" asp-action="Cursos" class="list-group-item list-group-item-action py-3 d-flex align-items-center justify-content-between border-0 rounded-3 mb-2 bg-light">
+                        <div class="d-flex align-items-center">
+                            <span class="p-2 bg-primary bg-opacity-10 text-primary rounded-3 me-3"><i class="bi bi-book fs-4"></i></span>
+                            <div>
+                                <h6 class="fw-bold mb-0">Mis Cursos y Secciones</h6>
+                                <small class="text-muted">Consulta tus asignaciones, horarios, aulas y lista de estudiantes</small>
+                            </div>
+                        </div>
+                        <i class="bi bi-chevron-right text-muted"></i>
+                    </a>
+                    <a asp-controller="Docente" asp-action="Cursos" class="list-group-item list-group-item-action py-3 d-flex align-items-center justify-content-between border-0 rounded-3 mb-2 bg-light">
+                        <div class="d-flex align-items-center">
+                            <span class="p-2 bg-success bg-opacity-10 text-success rounded-3 me-3"><i class="bi bi-check2-square fs-4"></i></span>
+                            <div>
+                                <h6 class="fw-bold mb-0">Control de Asistencia</h6>
+                                <small class="text-muted">Registra y consulta asistencia diaria por fecha y sección</small>
+                            </div>
+                        </div>
+                        <i class="bi bi-chevron-right text-muted"></i>
+                    </a>
+                    <a asp-controller="Docente" asp-action="Cursos" class="list-group-item list-group-item-action py-3 d-flex align-items-center justify-content-between border-0 rounded-3 mb-2 bg-light">
+                        <div class="d-flex align-items-center">
+                            <span class="p-2 bg-warning bg-opacity-10 text-dark rounded-3 me-3"><i class="bi bi-pencil-score fs-4"></i></span>
+                            <div>
+                                <h6 class="fw-bold mb-0">Evaluaciones y Registro de Notas</h6>
+                                <small class="text-muted">Crea evaluaciones continuas y registra promedios de alumnos</small>
+                            </div>
+                        </div>
+                        <i class="bi bi-chevron-right text-muted"></i>
+                    </a>
+                    <a asp-controller="Docente" asp-action="Cursos" class="list-group-item list-group-item-action py-3 d-flex align-items-center justify-content-between border-0 rounded-3 bg-light">
+                        <div class="d-flex align-items-center">
+                            <span class="p-2 bg-dark bg-opacity-10 text-dark rounded-3 me-3"><i class="bi bi-megaphone fs-4"></i></span>
+                            <div>
+                                <h6 class="fw-bold mb-0">Comunicados, Limpieza y Conducta</h6>
+                                <small class="text-muted">Publica avisos por sección, asigna turnos de limpieza y anotaciones de conducta</small>
+                            </div>
+                        </div>
+                        <i class="bi bi-chevron-right text-muted"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <div class="card shadow-sm border-0 rounded-4 h-100">
+            <div class="card-header bg-dark text-white rounded-top-4 pt-4 px-4">
+                <h5 class="fw-bold mb-0 text-warning"><i class="bi bi-info-circle-fill me-2"></i>Operaciones Habilitadas</h5>
+            </div>
+            <div class="card-body p-4">
+                <ul class="list-group list-group-flush mb-3">
+                    <li class="list-group-item border-0 ps-0 py-2 d-flex align-items-center">
+                        <i class="bi bi-check-circle-fill text-success me-2 fs-5"></i>
+                        <span>Registro de Asistencias</span>
+                    </li>
+                    <li class="list-group-item border-0 ps-0 py-2 d-flex align-items-center">
+                        <i class="bi bi-check-circle-fill text-success me-2 fs-5"></i>
+                        <span>Evaluaciones y Promedios</span>
+                    </li>
+                    <li class="list-group-item border-0 ps-0 py-2 d-flex align-items-center">
+                        <i class="bi bi-check-circle-fill text-success me-2 fs-5"></i>
+                        <span>Asignación de Turnos de Limpieza</span>
+                    </li>
+                    <li class="list-group-item border-0 ps-0 py-2 d-flex align-items-center">
+                        <i class="bi bi-check-circle-fill text-success me-2 fs-5"></i>
+                        <span>Publicación de Comunicados</span>
+                    </li>
+                    <li class="list-group-item border-0 ps-0 py-2 d-flex align-items-center">
+                        <i class="bi bi-check-circle-fill text-success me-2 fs-5"></i>
+                        <span>Anotaciones de Conducta</span>
+                    </li>
+                </ul>
+
+                <a asp-controller="Docente" asp-action="Cursos" class="btn btn-outline-dark w-100 rounded-3 fw-bold mt-2">
+                    <i class="bi bi-arrow-right-circle me-1"></i> Ir a Mis Cursos
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

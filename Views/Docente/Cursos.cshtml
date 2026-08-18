@@ -1,0 +1,174 @@
+﻿@model IEnumerable<IE_FYA_Blackboard.Dtos.CursoAsignadoDto>
+
+@{
+    ViewData["Title"] = "Mis cursos y secciones";
+}
+
+<div class="container-fluid px-4 py-4">
+
+    <div class="page-header">
+        <div>
+            <h1>Mis cursos y secciones</h1>
+            <p>Consulta tus asignaciones académicas y administra cada sección.</p>
+        </div>
+
+        <a asp-controller="Docente"
+           asp-action="Index"
+           class="btn btn-outline-dark">
+            Volver al inicio
+        </a>
+    </div>
+
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">
+            @TempData["Error"]
+        </div>
+    }
+
+    <div class="content-panel">
+
+        <div class="content-panel-header">
+            <div>
+                <h2>Asignaciones activas</h2>
+                <span>@Model.Count() registro(s)</span>
+            </div>
+        </div>
+
+        @if (!Model.Any())
+        {
+            <div class="empty-state">
+                <h3>No tienes cursos asignados</h3>
+                <p>Consulta con el administrador para verificar tus asignaciones.</p>
+            </div>
+        }
+        else
+        {
+            <div class="table-responsive">
+
+                <table class="table course-table align-middle mb-0">
+
+                    <thead>
+                        <tr>
+                            <th>Curso</th>
+                            <th>Grado y sección</th>
+                            <th>Alumnos</th>
+                            <th>Horario</th>
+                            <th>Aula</th>
+                            <th class="text-end">Acciones</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        @foreach (var curso in Model)
+                        {
+                            <tr>
+                                <td>
+                                    <div class="course-name">
+                                        @curso.CursoNombre
+                                    </div>
+
+                                    <div class="course-code">
+                                        Asignación #@curso.AsignacionID
+                                    </div>
+                                </td>
+
+                                <td>
+                                    <div>@curso.GradoNombre</div>
+                                    <small class="text-muted">
+                                        @curso.SeccionNombre
+                                    </small>
+                                </td>
+
+                                <td>
+                                    @curso.CantidadAlumnos
+                                </td>
+
+                                <td>
+                                    @(string.IsNullOrWhiteSpace(curso.Horario)
+                                        ? "Sin horario asignado"
+                                        : curso.Horario)
+                                </td>
+
+                                <td>
+                                    @(string.IsNullOrWhiteSpace(curso.Aula)
+                                        ? "Sin aula asignada"
+                                        : curso.Aula)
+                                </td>
+
+                                <td class="text-end">
+
+                                    <div class="dropdown">
+
+                                        <button class="btn btn-sm btn-dark dropdown-toggle"
+                                                type="button"
+                                                data-bs-toggle="dropdown">
+                                            Gestionar
+                                        </button>
+
+                                        <ul class="dropdown-menu dropdown-menu-end">
+
+                                            <li>
+                                                <a class="dropdown-item"
+                                                   asp-controller="Docente"
+                                                   asp-action="Asistencia"
+                                                   asp-route-asignacionId="@curso.AsignacionID">
+                                                    Tomar asistencia
+                                                </a>
+                                            </li>
+
+                                            <li>
+                                                <a class="dropdown-item"
+                                                   asp-controller="Docente"
+                                                   asp-action="Evaluaciones"
+                                                   asp-route-asignacionId="@curso.AsignacionID">
+                                                    Evaluaciones y notas
+                                                </a>
+                                            </li>
+
+                                            <li>
+                                                <a class="dropdown-item"
+                                                   asp-controller="Docente"
+                                                   asp-action="Limpieza"
+                                                   asp-route-seccionId="@curso.SeccionID">
+                                                    Turnos de limpieza
+                                                </a>
+                                            </li>
+
+                                            <li>
+                                                <a class="dropdown-item"
+                                                   asp-controller="Docente"
+                                                   asp-action="Comunicados"
+                                                   asp-route-seccionId="@curso.SeccionID">
+                                                    Comunicados
+                                                </a>
+                                            </li>
+
+                                            <li><hr class="dropdown-divider" /></li>
+
+                                            <li>
+                                                <a class="dropdown-item text-danger"
+                                                   asp-controller="Docente"
+                                                   asp-action="Conducta"
+                                                   asp-route-asignacionId="@curso.AsignacionID">
+                                                    Anotaciones de conducta
+                                                </a>
+                                            </li>
+
+                                        </ul>
+
+                                    </div>
+
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+
+                </table>
+
+            </div>
+        }
+
+    </div>
+
+</div>

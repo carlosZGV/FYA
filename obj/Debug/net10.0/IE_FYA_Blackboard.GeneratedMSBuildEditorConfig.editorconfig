@@ -1,0 +1,124 @@
+is_global = true
+build_property.TargetFramework = net10.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v10.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EntryPointFilePath = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = IE_FYA_Blackboard
+build_property.RootNamespace = IE_FYA_Blackboard
+build_property.ProjectDir = G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 10.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 10.0
+build_property.EnableCodeStyleSeverity = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/Admin/CrearHorario.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQ3JlYXJIb3JhcmlvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/Admin/Docentes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cRG9jZW50ZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/Admin/EditarAlumno.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cRWRpdGFyQWx1bW5vLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/Admin/EditarDocente.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cRWRpdGFyRG9jZW50ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/Admin/EditarHorario.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cRWRpdGFySG9yYXJpby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/Admin/Horarios.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cSG9yYXJpb3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/Admin/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/Admin/Matricula.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cTWF0cmljdWxhLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/Alumno/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWx1bW5vXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/Docente/Asistencia.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9jZW50ZVxBc2lzdGVuY2lhLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/Docente/Comunicados.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9jZW50ZVxDb211bmljYWRvcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/Docente/Conducta.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9jZW50ZVxDb25kdWN0YS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/Docente/Cursos.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9jZW50ZVxDdXJzb3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/Docente/Evaluaciones.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9jZW50ZVxFdmFsdWFjaW9uZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/Docente/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9jZW50ZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/Docente/Limpieza.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9jZW50ZVxMaW1waWV6YS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/Docente/Notas.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9jZW50ZVxOb3Rhcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[G:/Progrmas_Para_Estudios/Cursos cibertec/4.Ciclo/DESARROLLO DE SERVICIOS WEB I/examen/3/IE_FYA_Blackboard/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-p9dmyyr2vc

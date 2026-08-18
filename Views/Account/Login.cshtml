@@ -1,0 +1,98 @@
+@model IE_FYA_Blackboard.Dtos.LoginDto
+
+@{
+    Layout = null;
+    ViewData["Title"] = "Acceso Institucional - IE FYA Blackboard";
+}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .login-card {
+            border: none;
+            border-radius: 1.25rem;
+            box-shadow: 0 1rem 3rem rgba(0,0,0,0.4);
+            overflow: hidden;
+            background: #ffffff;
+        }
+        .login-header {
+            background: #1e293b;
+            color: #ffffff;
+            padding: 2.5rem 2rem 2rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-6 col-lg-5 col-xl-4">
+            <div class="card login-card">
+                <div class="login-header">
+                    <div class="mb-3">
+                        <span class="p-3 bg-primary bg-opacity-25 rounded-circle d-inline-block">
+                            <i class="bi bi-mortarboard-fill fs-1 text-warning"></i>
+                        </span>
+                    </div>
+                    <h3 class="fw-bold mb-1">Portal I.E. "FYA"</h3>
+                    <p class="text-white-50 small mb-0">Dashboard Estudiantil e Institucional</p>
+                </div>
+                <div class="card-body p-4 p-md-5">
+
+                    <form asp-action="Login" method="post">
+                        @Html.AntiForgeryToken()
+                        <div asp-validation-summary="ModelOnly" class="alert alert-danger py-2 small" role="alert"></div>
+
+                        <div class="mb-3">
+                            <label asp-for="Username" class="form-label fw-semibold text-secondary"></label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light text-muted"><i class="bi bi-person-fill"></i></span>
+                                <input asp-for="Username" class="form-control form-control-lg" placeholder="Ingrese su usuario" required />
+                            </div>
+                            <span asp-validation-for="Username" class="text-danger small"></span>
+                        </div>
+
+                        <div class="mb-4">
+                            <label asp-for="Password" class="form-label fw-semibold text-secondary"></label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light text-muted"><i class="bi bi-lock-fill"></i></span>
+                                <input asp-for="Password" class="form-control form-control-lg" placeholder="••••••••" required />
+                            </div>
+                            <span asp-validation-for="Password" class="text-danger small"></span>
+                        </div>
+
+                        <div class="d-grid mb-3">
+                            <button type="submit" class="btn btn-primary btn-lg rounded-3 fw-bold py-3">
+                                <i class="bi bi-box-arrow-in-right me-2"></i>Iniciar Sesión
+                            </button>
+                        </div>
+                    </form>
+
+
+
+                </div>
+            </div>
+            <div class="text-center mt-3 text-white-50 small">
+                &copy; 2026 Institución Educativa Pública "FYA"
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

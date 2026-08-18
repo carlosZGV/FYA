@@ -1,0 +1,287 @@
+@model IE_FYA_Blackboard.Dtos.AlumnoDashboardDto
+@using IE_FYA_Blackboard.Dtos
+
+@{
+    ViewData["Title"] = "Portal Estudiantil";
+    var notas = ViewBag.Notas as List<NotaAlumnoDto>;
+    var asistencias = ViewBag.Asistencias as List<AsistenciaAlumnoDto>;
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h3 class="fw-bold text-dark mb-1"><i class="bi bi-person-workspace me-2 text-primary"></i>Mi Portal Estudiantil</h3>
+        <p class="text-muted mb-0">Bienvenido, <strong>@Model.NombreCompleto</strong> (@Model.Grado - Sección @Model.Seccion)</p>
+    </div>
+</div>
+
+<!-- INFORMACIÓN PRINCIPAL DEL ESTUDIANTE -->
+<div class="row g-4 mb-4">
+    <div class="col-md-4">
+        <div class="card shadow-sm border-0 rounded-4 h-100">
+            <div class="card-header bg-dark text-white rounded-top-4 py-3 px-4">
+                <h6 class="fw-bold mb-0 text-warning"><i class="bi bi-person-vcard me-2"></i>Mi Información</h6>
+            </div>
+            <div class="card-body p-4">
+                <div class="d-flex align-items-center mb-3">
+                    <span class="p-3 bg-primary bg-opacity-10 text-primary rounded-circle me-3"><i class="bi bi-person-circle fs-3"></i></span>
+                    <div>
+                        <h6 class="fw-bold mb-0 text-dark">@Model.NombreCompleto</h6>
+                        <small class="text-muted">DNI: @Model.DNI</small>
+                    </div>
+                </div>
+                <hr class="my-3 text-muted" />
+                <div class="d-flex justify-content-between mb-2">
+                    <span class="text-muted small">Grado:</span>
+                    <span class="fw-bold text-dark small">@Model.Grado</span>
+                </div>
+                <div class="d-flex justify-content-between">
+                    <span class="text-muted small">Sección:</span>
+                    <span class="badge bg-primary bg-opacity-10 text-primary border border-primary px-3 py-1">@Model.Seccion</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow-sm border-0 rounded-4 h-100">
+            <div class="card-header bg-dark text-white rounded-top-4 py-3 px-4">
+                <h6 class="fw-bold mb-0 text-warning"><i class="bi bi-journal-bookmark me-2"></i>Mis Cursos Asignados</h6>
+            </div>
+            <div class="card-body p-3">
+                @if (Model.Cursos != null && Model.Cursos.Count > 0)
+                {
+                    <ul class="list-group list-group-flush">
+                        @foreach (var curso in Model.Cursos)
+                        {
+                            <li class="list-group-item border-0 py-2 d-flex align-items-center justify-content-between">
+                                <div class="d-flex align-items-center">
+                                    <i class="bi bi-book-half text-primary me-2 fs-5"></i>
+                                    <div>
+                                        <strong class="text-dark small d-block">@curso.Curso</strong>
+                                        <small class="text-muted"><i class="bi bi-person-badge me-1"></i>@curso.Docente</small>
+                                    </div>
+                                </div>
+                            </li>
+                        }
+                    </ul>
+                }
+                else
+                {
+                    <p class="text-muted small p-3 mb-0">No tienes cursos registrados.</p>
+                }
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow-sm border-0 rounded-4 h-100">
+            <div class="card-header bg-dark text-white rounded-top-4 py-3 px-4">
+                <h6 class="fw-bold mb-0 text-warning"><i class="bi bi-pie-chart me-2"></i>Resumen General</h6>
+            </div>
+            <div class="card-body p-4 d-flex flex-column justify-content-center">
+                <div class="d-flex align-items-center justify-content-between mb-3 p-3 bg-light rounded-3">
+                    <div class="d-flex align-items-center">
+                        <i class="bi bi-pencil-square text-warning fs-3 me-3"></i>
+                        <div>
+                            <span class="text-muted small d-block">Notas Registradas</span>
+                            <h5 class="fw-bold mb-0">@(notas?.Count ?? 0)</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="d-flex align-items-center justify-content-between p-3 bg-light rounded-3">
+                    <div class="d-flex align-items-center">
+                        <i class="bi bi-calendar-check text-success fs-3 me-3"></i>
+                        <div>
+                            <span class="text-muted small d-block">Asistencias Tomadas</span>
+                            <h5 class="fw-bold mb-0">@(asistencias?.Count ?? 0)</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- CLASES DE HOY Y HORARIO SEMANAL -->
+<div class="row g-4 mb-4">
+    <div class="col-lg-12">
+        <div class="card shadow-sm border-0 rounded-4">
+            <div class="card-header bg-white border-0 pt-4 px-4 d-flex justify-content-between align-items-center">
+                <h5 class="fw-bold mb-0"><i class="bi bi-calendar3 me-2 text-primary"></i>Horario Semanal de Clases</h5>
+            </div>
+            <div class="card-body p-0">
+                @if (Model.Horarios != null && Model.Horarios.Any())
+                {
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle mb-0">
+                            <thead class="table-light">
+                                <tr>
+                                    <th class="ps-4 py-3">Día</th>
+                                    <th class="py-3">Horario</th>
+                                    <th class="py-3">Curso</th>
+                                    <th class="py-3">Docente</th>
+                                    <th class="py-3">Aula</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var horario in Model.Horarios)
+                                {
+                                    <tr class="@(horario.EsHoy ? "table-warning fw-semibold" : "")">
+                                        <td class="ps-4">
+                                            @horario.DiaSemana
+                                            @if (horario.EsHoy)
+                                            {
+                                                <span class="badge bg-warning text-dark ms-2">Hoy</span>
+                                            }
+                                        </td>
+                                        <td>
+                                            <code>@horario.HoraInicio.ToString(@"hh\:mm") - @horario.HoraFin.ToString(@"hh\:mm")</code>
+                                        </td>
+                                        <td class="fw-bold text-dark">@horario.Curso</td>
+                                        <td><i class="bi bi-person me-1 text-muted"></i>@horario.Docente</td>
+                                        <td><span class="badge bg-secondary bg-opacity-10 text-secondary border">@horario.Aula</span></td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                }
+                else
+                {
+                    <p class="text-muted p-4 mb-0">No hay horarios registrados para tu sección.</p>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- DETALLE DE NOTAS Y ASISTENCIA -->
+<div class="row g-4 mb-4">
+    <!-- MIS NOTAS -->
+    <div class="col-lg-6">
+        <div class="card shadow-sm border-0 rounded-4 h-100">
+            <div class="card-header bg-white border-0 pt-4 px-4">
+                <h5 class="fw-bold mb-0"><i class="bi bi-journal-check me-2 text-warning"></i>Mis Notas y Calificaciones</h5>
+            </div>
+            <div class="card-body p-0">
+                @if (notas != null && notas.Any())
+                {
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle mb-0">
+                            <thead class="table-light">
+                                <tr>
+                                    <th class="ps-4 py-3">Curso</th>
+                                    <th class="py-3">Bimestre</th>
+                                    <th class="py-3 text-center">Nota</th>
+                                    <th class="py-3">Observación</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var nota in notas)
+                                {
+                                    <tr>
+                                        <td class="ps-4 fw-bold text-dark">@nota.Curso</td>
+                                        <td>Bimestre @nota.Bimestre</td>
+                                        <td class="text-center">
+                                            <span class="badge fs-6 @(nota.NotaEvaluacion >= 11 ? "bg-success" : "bg-danger")">
+                                                @nota.NotaEvaluacion
+                                            </span>
+                                        </td>
+                                        <td class="small text-muted">
+                                            @(string.IsNullOrWhiteSpace(nota.Observacion) ? "Sin observaciones" : nota.Observacion)
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                }
+                else
+                {
+                    <div class="alert alert-info border-0 rounded-3 m-4">
+                        <i class="bi bi-info-circle me-2"></i>No tienes notas registradas actualmente.
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+
+    <!-- MI ASISTENCIA -->
+    <div class="col-lg-6">
+        <div class="card shadow-sm border-0 rounded-4 h-100">
+            <div class="card-header bg-white border-0 pt-4 px-4">
+                <h5 class="fw-bold mb-0"><i class="bi bi-clipboard-check me-2 text-success"></i>Mi Control de Asistencia</h5>
+            </div>
+            <div class="card-body p-4">
+                @if (asistencias != null && asistencias.Any())
+                {
+                    <div class="row g-2 mb-3 text-center">
+                        <div class="col-4">
+                            <div class="p-2 bg-success bg-opacity-10 border border-success text-success rounded-3">
+                                <span class="d-block small fw-bold">Presentes</span>
+                                <span class="fs-5 fw-bold">@asistencias.Count(a => a.Estado.ToLower() == "presente")</span>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="p-2 bg-warning bg-opacity-10 border border-warning text-dark rounded-3">
+                                <span class="d-block small fw-bold">Tardanzas</span>
+                                <span class="fs-5 fw-bold">@asistencias.Count(a => a.Estado.ToLower() == "tardanza")</span>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="p-2 bg-danger bg-opacity-10 border border-danger text-danger rounded-3">
+                                <span class="d-block small fw-bold">Faltas</span>
+                                <span class="fs-5 fw-bold">@asistencias.Count(a => a.Estado.ToLower() == "falta")</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle mb-0">
+                            <thead class="table-light">
+                                <tr>
+                                    <th class="py-2">Fecha</th>
+                                    <th class="py-2">Curso</th>
+                                    <th class="py-2 text-center">Estado</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var asistencia in asistencias)
+                                {
+                                    <tr>
+                                        <td class="small">@asistencia.Fecha.ToString("dd/MM/yyyy")</td>
+                                        <td class="fw-semibold small">@asistencia.Curso</td>
+                                        <td class="text-center">
+                                            @if (asistencia.Estado.ToLower() == "presente")
+                                            {
+                                                <span class="badge bg-success">Presente</span>
+                                            }
+                                            else if (asistencia.Estado.ToLower() == "tardanza")
+                                            {
+                                                <span class="badge bg-warning text-dark">Tardanza</span>
+                                            }
+                                            else if (asistencia.Estado.ToLower() == "falta")
+                                            {
+                                                <span class="badge bg-danger">Falta</span>
+                                            }
+                                            else
+                                            {
+                                                <span class="badge bg-secondary">@asistencia.Estado</span>
+                                            }
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                }
+                else
+                {
+                    <div class="alert alert-info border-0 rounded-3 mb-0">
+                        <i class="bi bi-info-circle me-2"></i>No tienes registros de asistencia cargados.
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>

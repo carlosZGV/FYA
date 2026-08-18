@@ -1,0 +1,272 @@
+﻿@model IE_FYA_Blackboard.Dtos.Docente.RegistroNotasViewDto
+
+@{
+    ViewData["Title"] = "Registro de notas";
+
+    var notasRegistradas = Model.Alumnos.Count(x => x.NotaEvaluacion.HasValue);
+    var promedio = Model.Alumnos
+        .Where(x => x.NotaEvaluacion.HasValue)
+        .Select(x => x.NotaEvaluacion!.Value)
+        .DefaultIfEmpty(0)
+        .Average();
+}
+
+<div class="container-fluid px-4 py-4">
+
+    <div class="page-header">
+
+        <div>
+            <h1>Registro de notas</h1>
+            <p class="text-muted">
+                Administra las calificaciones de la evaluación seleccionada.
+            </p>
+        </div>
+
+        <a asp-controller="Docente"
+           asp-action="Evaluaciones"
+           asp-route-asignacionId="@Model.AsignacionID"
+           class="btn btn-outline-dark">
+
+            ← Volver
+
+        </a>
+
+    </div>
+
+    @if (TempData["Mensaje"] != null)
+    {
+        <div class="alert alert-success">
+            @TempData["Mensaje"]
+        </div>
+    }
+
+    <div class="content-panel">
+
+        <div class="content-panel-header">
+
+            <div>
+
+                <h2>@Model.EvaluacionNombre</h2>
+
+                <span>
+
+                    @Model.CursoNombre
+
+                    ·
+
+                    @Model.GradoSeccion
+
+                </span>
+
+            </div>
+
+            <div class="evaluation-total">
+
+                <span>Tipo</span>
+                <strong>@Model.TipoEvaluacion</strong>
+
+                <span>Bimestre</span>
+                <strong>@($"{Model.Bimestre}.º")</strong>
+
+                <span>Peso</span>
+                <strong>@Model.Peso %</strong>
+
+            </div>
+
+        </div>
+
+        <div class="grade-summary">
+
+            <div class="grade-summary-item">
+                <span>Alumnos</span>
+                <strong>@Model.Alumnos.Count</strong>
+            </div>
+
+            <div class="grade-summary-item">
+                <span>Registradas</span>
+                <strong>@notasRegistradas</strong>
+            </div>
+
+            <div class="grade-summary-item">
+                <span>Pendientes</span>
+                <strong>@(Model.Alumnos.Count - notasRegistradas)</strong>
+            </div>
+
+            <div class="grade-summary-item">
+                <span>Promedio</span>
+                <strong>
+
+                    @(notasRegistradas == 0
+                        ? "-"
+                        : promedio.ToString("0.00"))
+
+                </strong>
+            </div>
+
+        </div>
+
+        <form asp-action="GuardarNotas"
+              method="post">
+
+            @Html.AntiForgeryToken()
+
+            <input asp-for="EvaluacionID" type="hidden" />
+            <input asp-for="AsignacionID" type="hidden" />
+
+            <div class="table-responsive">
+
+                <table class="table course-table align-middle mb-0">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>#</th>
+
+                            <th>Alumno</th>
+
+                            <th style="width:170px;">
+                                Nota
+                            </th>
+
+                            <th style="width:150px;">
+                                Estado
+                            </th>
+
+                            <th>
+                                Observación
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        @for (int i = 0; i < Model.Alumnos.Count; i++)
+                        {
+                            var nota = Model.Alumnos[i].NotaEvaluacion;
+
+                            string estado;
+                            string clase;
+
+                            if (!nota.HasValue)
+                            {
+                                estado = "Pendiente";
+                                clase = "bg-secondary";
+                            }
+                            else if (nota >= 18)
+                            {
+                                estado = "Excelente";
+                                clase = "bg-success";
+                            }
+                            else if (nota >= 14)
+                            {
+                                estado = "Bueno";
+                                clase = "bg-primary";
+                            }
+                            else if (nota >= 11)
+                            {
+                                estado = "Regular";
+                                clase = "bg-warning text-dark";
+                            }
+                            else
+                            {
+                                estado = "Desaprobado";
+                                clase = "bg-danger";
+                            }
+
+                            <tr>
+
+                                <td>
+
+                                    @(i + 1)
+
+                                </td>
+
+                                <td>
+
+                                    <strong>
+                                        @Model.Alumnos[i].NombreCompleto
+                                    </strong>
+
+                                    <input asp-for="Alumnos[i].AlumnoID"
+                                           type="hidden" />
+
+                                    <input asp-for="Alumnos[i].NombreCompleto"
+                                           type="hidden" />
+
+                                </td>
+
+                                <td>
+
+                                    <div class="d-flex align-items-center gap-2">
+
+                                        <input asp-for="Alumnos[i].NotaEvaluacion"
+                                               type="number"
+                                               min="0"
+                                               max="20"
+                                               step="0.01"
+                                               class="form-control" />
+
+                                        <small>/20</small>
+
+                                    </div>
+
+                                </td>
+
+                                <td>
+
+                                    <span class="badge @clase">
+
+                                        @estado
+
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <input asp-for="Alumnos[i].Observacion"
+                                           class="form-control"
+                                           placeholder="Observación opcional" />
+
+                                </td>
+
+                            </tr>
+                        }
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <div class="content-panel-header">
+
+                <small class="text-muted">
+
+                    Las notas válidas son entre 0 y 20.
+
+                </small>
+
+                <button type="submit"
+                        class="btn btn-dark">
+
+                    Guardar calificaciones
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+@section Scripts {
+
+    <partial name="_ValidationScriptsPartial" />
+
+}

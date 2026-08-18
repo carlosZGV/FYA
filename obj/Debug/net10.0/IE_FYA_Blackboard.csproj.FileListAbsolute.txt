@@ -1,0 +1,278 @@
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\appsettings.json
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\IE_FYA_Blackboard.staticwebassets.runtime.json
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\IE_FYA_Blackboard.staticwebassets.endpoints.json
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\IE_FYA_Blackboard.exe
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\IE_FYA_Blackboard.deps.json
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\IE_FYA_Blackboard.runtimeconfig.json
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\IE_FYA_Blackboard.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\IE_FYA_Blackboard.pdb
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\System.Drawing.Common.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\System.Runtime.Caching.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\System.Security.Permissions.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\System.Windows.Extensions.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.csproj.AssemblyReference.cache
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.AssemblyInfoInputs.cache
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.AssemblyInfo.cs
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.csproj.CoreCompileInputs.cache
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.RazorAssemblyInfo.cache
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.RazorAssemblyInfo.cs
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\scopedcss\bundle\IE_FYA_Blackboard.styles.css
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\scopedcss\projectbundle\IE_FYA_Blackboard.bundle.scp.css
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\k83ywsizdw-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\5fjpsve6h7-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\ll5emm84vy-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\nmhzwtydmn-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\9socwhjbl6-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\f1vkj3c08h-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\bonauqw28i-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\1p8utg7nik-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\czlh1zg96z-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\l5bpdex9ux-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\y6or26vwcw-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\ig6fkshf88-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\krbxh60fzw-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\ogeeohe8lh-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\99g5guudos-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\yujqbedlj3-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\qab1fsnoso-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\ka8fn473b0-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\yt1qhprwgy-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\f4q0ao8r2c-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\lgjxft43x3-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\txfygzzxzq-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\9mbxka05i6-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\t3c5gl44v2-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\rdmctvqqv9-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\jtzqbhszom-{0}-06098lyss8-06098lyss8.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\lppsdbdjkn-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\k09d7gwtor-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\gxxlhzi4tj-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\ng0o5rlwnm-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\adthw4vm76-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\xdkfa22cmw-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\mhlx0jq7d0-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\wa65sw1p4n-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\30n4mds8ff-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\nm4pxnggqa-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\k31ndes0g6-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\5hkqdjk7rd-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\khvzq28rld-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\0dhajwtw7l-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\rpbbyldavo-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\7gvevcf2g4-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\0r7adnvb0j-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\umjnul4wbg-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\wm1uvh5hn1-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\mjom9sh6z9-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\bso605rbqk-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\ua99v6w4ft-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\j6elr86z4r-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\muvc2v88lp-{0}-356vix0kms-356vix0kms.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\vk6vevyg0w-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\s7rnynrypy-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\gumzf1wim2-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\ijlftsug07-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\w3zdb9ksdz-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\rl20cxq3tx-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\nj8cguy2xq-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\rtorfkgvih-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\emurxv6jtc-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\6w9ofcklkq-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\nc8x33lzhp-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\0buzzhq6gy-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\tt8q4jpe1d-{0}-qoglr1gz5l-qoglr1gz5l.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\koxay377fk-{0}-qoglr1gz5l-qoglr1gz5l.gz
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_B.5485EB55.Up2Date
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\refint\IE_FYA_Blackboard.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.pdb
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.genruntimeconfig.cache
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\ref\IE_FYA_Blackboard.dll
+C:\Users\carlo\.gemini\antigravity\scratch\IE_FYA_Blackboard\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\appsettings.Development.json
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\appsettings.json
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\IE_FYA_Blackboard.staticwebassets.runtime.json
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\IE_FYA_Blackboard.staticwebassets.endpoints.json
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\IE_FYA_Blackboard.exe
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\IE_FYA_Blackboard.deps.json
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\IE_FYA_Blackboard.runtimeconfig.json
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\IE_FYA_Blackboard.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\IE_FYA_Blackboard.pdb
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\Azure.Core.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\Azure.Identity.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\Microsoft.Win32.SystemEvents.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\System.ClientModel.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\System.Drawing.Common.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\System.Memory.Data.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\System.Runtime.Caching.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\System.Security.Permissions.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\System.Windows.Extensions.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.csproj.AssemblyReference.cache
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\rpswa.dswa.cache.json
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.GeneratedMSBuildEditorConfig.editorconfig
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.AssemblyInfoInputs.cache
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.AssemblyInfo.cs
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.csproj.CoreCompileInputs.cache
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.MvcApplicationPartsAssemblyInfo.cache
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.RazorAssemblyInfo.cache
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.RazorAssemblyInfo.cs
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\rjimswa.dswa.cache.json
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\scopedcss\bundle\IE_FYA_Blackboard.styles.css
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\scopedcss\projectbundle\IE_FYA_Blackboard.bundle.scp.css
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\k83ywsizdw-{0}-s9yx5qt4mn-s9yx5qt4mn.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\5fjpsve6h7-{0}-61n19gt1b8-61n19gt1b8.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\ll5emm84vy-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\nmhzwtydmn-{0}-bqjiyaj88i-bqjiyaj88i.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\9socwhjbl6-{0}-c2jlpeoesf-c2jlpeoesf.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\f1vkj3c08h-{0}-erw9l3u2r3-erw9l3u2r3.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\bonauqw28i-{0}-aexeepp0ev-aexeepp0ev.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\1p8utg7nik-{0}-d7shbmvgxk-d7shbmvgxk.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\czlh1zg96z-{0}-ausgxo2sd3-ausgxo2sd3.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\l5bpdex9ux-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\y6or26vwcw-{0}-cosvhxvwiu-cosvhxvwiu.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\ig6fkshf88-{0}-ub07r2b239-ub07r2b239.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\krbxh60fzw-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\ogeeohe8lh-{0}-b7pk76d08c-b7pk76d08c.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\99g5guudos-{0}-fsbi9cje9m-fsbi9cje9m.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\yujqbedlj3-{0}-rzd6atqjts-rzd6atqjts.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\qab1fsnoso-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\ka8fn473b0-{0}-dxx9fxp4il-dxx9fxp4il.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\yt1qhprwgy-{0}-jd9uben2k1-jd9uben2k1.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\f4q0ao8r2c-{0}-khv3u5hwcm-khv3u5hwcm.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\lgjxft43x3-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\txfygzzxzq-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\9mbxka05i6-{0}-c2oey78nd0-c2oey78nd0.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\t3c5gl44v2-{0}-tdbxkamptv-tdbxkamptv.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\rdmctvqqv9-{0}-j5mq2jizvt-j5mq2jizvt.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\jtzqbhszom-{0}-06098lyss8-06098lyss8.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\lppsdbdjkn-{0}-nvvlpmu67g-nvvlpmu67g.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\k09d7gwtor-{0}-s35ty4nyc5-s35ty4nyc5.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\gxxlhzi4tj-{0}-pj5nd1wqec-pj5nd1wqec.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\ng0o5rlwnm-{0}-46ein0sx1k-46ein0sx1k.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\adthw4vm76-{0}-v0zj4ognzu-v0zj4ognzu.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\xdkfa22cmw-{0}-37tfw0ft22-37tfw0ft22.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\mhlx0jq7d0-{0}-hrwsygsryq-hrwsygsryq.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\wa65sw1p4n-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\30n4mds8ff-{0}-ft3s53vfgj-ft3s53vfgj.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\nm4pxnggqa-{0}-6cfz1n2cew-6cfz1n2cew.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\k31ndes0g6-{0}-6pdc2jztkx-6pdc2jztkx.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\5hkqdjk7rd-{0}-493y06b0oq-493y06b0oq.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\khvzq28rld-{0}-iovd86k7lj-iovd86k7lj.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\0dhajwtw7l-{0}-vr1egmr9el-vr1egmr9el.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\rpbbyldavo-{0}-kbrnm935zg-kbrnm935zg.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\7gvevcf2g4-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\0r7adnvb0j-{0}-y7v9cxd14o-y7v9cxd14o.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\umjnul4wbg-{0}-notf2xhcfb-notf2xhcfb.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\wm1uvh5hn1-{0}-h1s4sie4z3-h1s4sie4z3.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\mjom9sh6z9-{0}-63fj8s7r0e-63fj8s7r0e.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\bso605rbqk-{0}-0j3bgjxly4-0j3bgjxly4.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\ua99v6w4ft-{0}-47otxtyo56-47otxtyo56.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\j6elr86z4r-{0}-4v8eqarkd7-4v8eqarkd7.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\muvc2v88lp-{0}-356vix0kms-356vix0kms.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\vk6vevyg0w-{0}-83jwlth58m-83jwlth58m.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\s7rnynrypy-{0}-mrlpezrjn3-mrlpezrjn3.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\gumzf1wim2-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\ijlftsug07-{0}-ag7o75518u-ag7o75518u.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\w3zdb9ksdz-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\rl20cxq3tx-{0}-0i3buxo5is-0i3buxo5is.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\nj8cguy2xq-{0}-o1o13a6vjx-o1o13a6vjx.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\rtorfkgvih-{0}-ttgo8qnofa-ttgo8qnofa.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\emurxv6jtc-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\6w9ofcklkq-{0}-muycvpuwrr-muycvpuwrr.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\nc8x33lzhp-{0}-87fc7y1x7t-87fc7y1x7t.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\0buzzhq6gy-{0}-mlv21k5csn-mlv21k5csn.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\tt8q4jpe1d-{0}-qoglr1gz5l-qoglr1gz5l.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\koxay377fk-{0}-qoglr1gz5l-qoglr1gz5l.gz
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\staticwebassets.build.json
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\staticwebassets.build.json.cache
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\staticwebassets.development.json
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\swae.build.ex.cache
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_B.5485EB55.Up2Date
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\refint\IE_FYA_Blackboard.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.pdb
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.genruntimeconfig.cache
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\ref\IE_FYA_Blackboard.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
