@@ -124,5 +124,20 @@ namespace IE_FYA_Blackboard.Services
         {
             await _adminRepository.deleteDocente(id);
         }
+
+        public async Task<bool> ExisteUsername(string username, int? ignoreUsuarioId = null)
+        {
+            return await _adminRepository.existeUsername(username, ignoreUsuarioId);
+        }
+
+        public async Task<bool> ExisteDniAlumno(string dni, int? ignoreAlumnoId = null)
+        {
+            return await _adminRepository.existeDniAlumno(dni, ignoreAlumnoId);
+        }
+
+        public async Task<bool> ExisteDniDocente(string dni, int? ignoreDocenteId = null)
+        {
+            return await _adminRepository.existeDniDocente(dni, ignoreDocenteId);
+        }
     }
 }

@@ -200,7 +200,6 @@ G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\
 G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
 G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\scopedcss\bundle\IE_FYA_Blackboard.styles.css
 G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\scopedcss\projectbundle\IE_FYA_Blackboard.bundle.scp.css
-G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\k83ywsizdw-{0}-s9yx5qt4mn-s9yx5qt4mn.gz
 G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\5fjpsve6h7-{0}-61n19gt1b8-61n19gt1b8.gz
 G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\ll5emm84vy-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\nmhzwtydmn-{0}-bqjiyaj88i-bqjiyaj88i.gz
@@ -275,4 +274,6 @@ G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\
 G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.pdb
 G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.genruntimeconfig.cache
 G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\ref\IE_FYA_Blackboard.dll
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\IE_FYA_Blackboard.sourcelink.json
+G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\compressed\k83ywsizdw-{0}-4p46735hw3-4p46735hw3.gz
 G:\Progrmas_Para_Estudios\Cursos cibertec\4.Ciclo\DESARROLLO DE SERVICIOS WEB I\examen\3\IE_FYA_Blackboard\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

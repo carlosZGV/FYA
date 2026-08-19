@@ -126,6 +126,16 @@ namespace IE_FYA_Blackboard.Controllers
         {
             if (!EsAdmin()) return RedirectToAction("Login", "Account");
 
+            if (await _adminService.ExisteUsername(dto.Username))
+            {
+                ModelState.AddModelError("Username", "El usuario login ya se encuentra registrado.");
+            }
+
+            if (await _adminService.ExisteDniAlumno(dto.DNI))
+            {
+                ModelState.AddModelError("DNI", "El DNI ya se encuentra registrado para otro alumno.");
+            }
+
             if (!ModelState.IsValid)
             {
                 await CargarCombosMatriculaAsync();
@@ -133,9 +143,19 @@ namespace IE_FYA_Blackboard.Controllers
                 return View(dto);
             }
 
-            await _adminService.registrarAlumno(dto);
-            TempData["MensajeExito"] = "Alumno matriculado exitosamente en el sistema.";
-            return RedirectToAction(nameof(Matricula));
+            try
+            {
+                await _adminService.registrarAlumno(dto);
+                TempData["MensajeExito"] = "Alumno matriculado exitosamente en el sistema.";
+                return RedirectToAction(nameof(Matricula));
+            }
+            catch (Exception)
+            {
+                ModelState.AddModelError("", "Ocurrió un error al procesar la matrícula. Verifique los datos ingresados.");
+                await CargarCombosMatriculaAsync();
+                ViewBag.Alumnos = await _adminService.GetAlumnosMatriculados();
+                return View(dto);
+            }
         }
 
         [HttpGet]
@@ -153,15 +173,34 @@ namespace IE_FYA_Blackboard.Controllers
         {
             if (!EsAdmin()) return RedirectToAction("Login", "Account");
 
+            if (await _adminService.ExisteUsername(dto.Username))
+            {
+                ModelState.AddModelError("Username", "El usuario login ya se encuentra registrado.");
+            }
+
+            if (await _adminService.ExisteDniDocente(dto.DNI))
+            {
+                ModelState.AddModelError("DNI", "El DNI ya se encuentra registrado para otro docente.");
+            }
+
             if (!ModelState.IsValid)
             {
                 ViewBag.Docentes = await _adminService.GetDocentes();
                 return View(dto);
             }
 
-            await _adminService.registrarDocente(dto);
-            TempData["MensajeExito"] = "Nuevo docente registrado exitosamente en la institución.";
-            return RedirectToAction(nameof(Docentes));
+            try
+            {
+                await _adminService.registrarDocente(dto);
+                TempData["MensajeExito"] = "Nuevo docente registrado exitosamente en la institución.";
+                return RedirectToAction(nameof(Docentes));
+            }
+            catch (Exception)
+            {
+                ModelState.AddModelError("", "Ocurrió un error al registrar al docente. Verifique los datos ingresados.");
+                ViewBag.Docentes = await _adminService.GetDocentes();
+                return View(dto);
+            }
         }
 
         [HttpGet]
@@ -182,15 +221,34 @@ namespace IE_FYA_Blackboard.Controllers
         {
             if (!EsAdmin()) return RedirectToAction("Login", "Account");
 
+            if (await _adminService.ExisteUsername(dto.Username, dto.UsuarioID))
+            {
+                ModelState.AddModelError("Username", "El usuario login ya se encuentra registrado.");
+            }
+
+            if (await _adminService.ExisteDniAlumno(dto.DNI, dto.AlumnoID))
+            {
+                ModelState.AddModelError("DNI", "El DNI ya se encuentra registrado para otro alumno.");
+            }
+
             if (!ModelState.IsValid)
             {
                 await CargarCombosMatriculaAsync();
                 return View(dto);
             }
 
-            await _adminService.UpdateAlumno(dto);
-            TempData["MensajeExito"] = "Datos del alumno actualizados correctamente.";
-            return RedirectToAction(nameof(Matricula));
+            try
+            {
+                await _adminService.UpdateAlumno(dto);
+                TempData["MensajeExito"] = "Datos del alumno actualizados correctamente.";
+                return RedirectToAction(nameof(Matricula));
+            }
+            catch (Exception)
+            {
+                ModelState.AddModelError("", "Ocurrió un error al actualizar los datos del alumno.");
+                await CargarCombosMatriculaAsync();
+                return View(dto);
+            }
         }
 
         [HttpPost]
@@ -199,8 +257,15 @@ namespace IE_FYA_Blackboard.Controllers
         {
             if (!EsAdmin()) return RedirectToAction("Login", "Account");
 
-            await _adminService.DeleteAlumno(id);
-            TempData["MensajeExito"] = "Alumno eliminado del sistema correctamente.";
+            try
+            {
+                await _adminService.DeleteAlumno(id);
+                TempData["MensajeExito"] = "Alumno eliminado del sistema correctamente.";
+            }
+            catch (Exception)
+            {
+                TempData["MensajeError"] = "No se pudo eliminar el alumno porque tiene registros asociados.";
+            }
             return RedirectToAction(nameof(Matricula));
         }
 
@@ -221,14 +286,32 @@ namespace IE_FYA_Blackboard.Controllers
         {
             if (!EsAdmin()) return RedirectToAction("Login", "Account");
 
+            if (await _adminService.ExisteUsername(dto.Username, dto.UsuarioID))
+            {
+                ModelState.AddModelError("Username", "El usuario login ya se encuentra registrado.");
+            }
+
+            if (await _adminService.ExisteDniDocente(dto.DNI, dto.DocenteID))
+            {
+                ModelState.AddModelError("DNI", "El DNI ya se encuentra registrado para otro docente.");
+            }
+
             if (!ModelState.IsValid)
             {
                 return View(dto);
             }
 
-            await _adminService.UpdateDocente(dto);
-            TempData["MensajeExito"] = "Datos del docente actualizados correctamente.";
-            return RedirectToAction(nameof(Docentes));
+            try
+            {
+                await _adminService.UpdateDocente(dto);
+                TempData["MensajeExito"] = "Datos del docente actualizados correctamente.";
+                return RedirectToAction(nameof(Docentes));
+            }
+            catch (Exception)
+            {
+                ModelState.AddModelError("", "Ocurrió un error al actualizar los datos del docente.");
+                return View(dto);
+            }
         }
 
         [HttpPost]
@@ -237,8 +320,15 @@ namespace IE_FYA_Blackboard.Controllers
         {
             if (!EsAdmin()) return RedirectToAction("Login", "Account");
 
-            await _adminService.DeleteDocente(id);
-            TempData["MensajeExito"] = "Docente eliminado del sistema correctamente.";
+            try
+            {
+                await _adminService.DeleteDocente(id);
+                TempData["MensajeExito"] = "Docente eliminado del sistema correctamente.";
+            }
+            catch (Exception)
+            {
+                TempData["MensajeError"] = "No se pudo eliminar el docente porque tiene registros asociados.";
+            }
             return RedirectToAction(nameof(Docentes));
         }
 

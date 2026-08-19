@@ -403,5 +403,26 @@ namespace IE_FYA_Blackboard.Repositories
                 await _appDbContext.SaveChangesAsync();
             }
         }
+
+        public async Task<bool> existeUsername(string username, int? ignoreUsuarioId = null)
+        {
+            if (string.IsNullOrWhiteSpace(username)) return false;
+            return await _appDbContext.Usuarios
+                .AnyAsync(u => u.Username.ToLower() == username.Trim().ToLower() && (ignoreUsuarioId == null || u.UsuarioID != ignoreUsuarioId));
+        }
+
+        public async Task<bool> existeDniAlumno(string dni, int? ignoreAlumnoId = null)
+        {
+            if (string.IsNullOrWhiteSpace(dni)) return false;
+            return await _appDbContext.Alumnos
+                .AnyAsync(a => a.DNI == dni.Trim() && (ignoreAlumnoId == null || a.AlumnoID != ignoreAlumnoId));
+        }
+
+        public async Task<bool> existeDniDocente(string dni, int? ignoreDocenteId = null)
+        {
+            if (string.IsNullOrWhiteSpace(dni)) return false;
+            return await _appDbContext.Docentes
+                .AnyAsync(d => d.DNI == dni.Trim() && (ignoreDocenteId == null || d.DocenteID != ignoreDocenteId));
+        }
     }
 }

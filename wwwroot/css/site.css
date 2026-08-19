@@ -1410,3 +1410,7 @@ body {
         align-items: flex-start;
     }
 }
+
+.validation-summary-valid {
+    display: none;
+}
